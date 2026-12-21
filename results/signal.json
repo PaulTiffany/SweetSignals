@@ -1,0 +1,60 @@
+{
+  "dialogue": [
+    {
+      "duration": 0.8047103,
+      "label": "2",
+      "onset": 7125.8437,
+      "phase": [
+        0.0,
+        0.30223659371577577,
+        0.582988188420106,
+        0.7895013895062609,
+        1.0
+      ],
+      "rec": "sw061b001_7071"
+    },
+    {
+      "duration": 0.9261698,
+      "label": "3",
+      "onset": 7128.3216,
+      "phase": [
+        0.0,
+        0.27796954726876216,
+        0.5552467808818642,
+        0.7768562524927934,
+        1.0
+      ],
+      "rec": "sw061b001_7071"
+    },
+    {
+      "duration": 0.7483763,
+      "label": "2",
+      "onset": 7129.8734,
+      "phase": [
+        0.0,
+        0.3005823036766187,
+        0.562871105348086,
+        0.7763716299532157,
+        1.0
+      ],
+      "rec": "sw061b001_7071"
+    }
+  ],
+  "model": "Two-sided constant retreat. Simulated, uncalibrated.",
+  "selected": 0,
+  "source": "https://raw.githubusercontent.com/pratyushasharma/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv",
+  "web_mm": [
+    0.6000000000000001,
+    1.2000000000000002,
+    1.75,
+    2.2,
+    2.6
+  ],
+  "x_mm": [
+    6.0,
+    13.0,
+    20.0,
+    27.0,
+    34.0
+  ]
+}

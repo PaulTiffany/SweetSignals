@@ -1,0 +1,27 @@
+{
+  "classification": "exploratory",
+  "command": "python run.py",
+  "data_sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+  "date": "2026-12-21",
+  "elapsed_s": 7.1772904000245035,
+  "environment": [
+    "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "Windows-11-10.0.26300-SP0",
+    "2.1.3"
+  ],
+  "hashes": {
+    "experiments/design.md": "0a81933e066e96d360f5dc61f79480b554d8beaba394a47cd66614ff3bf85356",
+    "results/dialogue.json": "c26b6b9b7ae8650b12c320636cf347f20502b8e377da10ff331d86c21e209345",
+    "results/erosion.json": "1f51f7e4d37fde8dc11387c9a1ca4702c35d7fe7d168940be0f152af5e3136af",
+    "results/errors.csv": "4304c9186ef1a151257b2e079517b431054c297f66101a8de88ef0b53012b43b",
+    "results/signal.json": "fa907acfdacfcff007168ba9aecd6c380c0fc531ee2a871dc021af498240b232",
+    "run.py": "1de41cc7651dd06ba17212ef46381b8fbc4356f9d1156ec7880ddaea359d00e7"
+  },
+  "revision": "52c3d2d44a08cad7e52c4cde57d8a22fc82d282a",
+  "seeds": [
+    111,
+    911,
+    112
+  ],
+  "source": "https://raw.githubusercontent.com/pratyushasharma/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv"
+}

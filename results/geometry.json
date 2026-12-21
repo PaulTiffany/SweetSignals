@@ -1,0 +1,12 @@
+{
+  "oriented_pairs": true,
+  "sha256": "828a34d57a24d749c4fe3b31bae24f9c56d5e8a47d9bbc9ef3444bb0fd657559",
+  "source": "e22581282115e7cc951f928005e8f924f2f4f966d69feebd56842121b9cbb34c",
+  "span_mm": [
+    78.0,
+    31.000000000027775,
+    3.6
+  ],
+  "triangles": 283080,
+  "volume_mm3": 5681.830878542554
+}
