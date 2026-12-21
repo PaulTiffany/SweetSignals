@@ -1,0 +1,3 @@
+﻿# SS-02b · Geometry correction after first export
+
+The initial 14-window reference geometry had a positive but small nominal edge clearance near the inner pair (0.100 mm). Preserve its summary as reference-v1.json. Before making the second export add a localized 1.85 mm allowance above the reference wells near |x| = 10 mm. Keep the well centers, web thicknesses, footprint length and timing model. Target at least 1 mm on the sampled perimeter and confirm that all four bottoms reach their nominal 2 mm thickness. This is a geometry check, not a manufacturing tolerance or a validation of the local erosion model.

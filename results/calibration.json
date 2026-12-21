@@ -1,0 +1,42 @@
+{
+  "concave": {
+    "calibrated": {
+      "misordered": 0.001,
+      "rmse": 0.03747219161252649
+    },
+    "original": {
+      "misordered": 0.0,
+      "rmse": 0.06832156754531366
+    }
+  },
+  "convex": {
+    "calibrated": {
+      "misordered": 0.0005,
+      "rmse": 0.035519563154646654
+    },
+    "original": {
+      "misordered": 0.026,
+      "rmse": 0.08898629516354373
+    }
+  },
+  "linear": {
+    "calibrated": {
+      "misordered": 0.0008,
+      "rmse": 0.0364730057971509
+    },
+    "original": {
+      "misordered": 0.00025,
+      "rmse": 0.030709351210674363
+    }
+  },
+  "quartic": {
+    "calibrated": {
+      "misordered": 0.01065,
+      "rmse": 0.056709146373667724
+    },
+    "original": {
+      "misordered": 0.1875,
+      "rmse": 0.12885441820280683
+    }
+  }
+}
