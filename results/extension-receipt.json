@@ -2,13 +2,13 @@
   "classification": "exploratory after SS-02",
   "command": "python calibrate.py",
   "data_sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
-  "elapsed_s": 1.4685379999573343,
+  "elapsed_s": 1.2741523999720812,
   "hashes": {
-    "calibrate.py": "1605a6db94942cb34c59ded9f2dec3a4ac221ff11b6b05000cb62df7de4e4189",
+    "calibrate.py": "140a8f87558be18866723950ce07d8bc1895167b826438f6b7ae37a04e46731b",
     "coupon.py": "e22581282115e7cc951f928005e8f924f2f4f966d69feebd56842121b9cbb34c",
     "experiments/extension.md": "248aa605b513c02462c4fde0f015b801bb715e321d22ff019d8a71771c07c48f",
     "results/calibration.json": "1cd37b3ab8a83138f807634b1d18c8dc199442d35d584a736b730c4daedfb92d",
-    "results/reference-geometry.json": "9c084b5277199c22f27ae897b8a233bbde2f7cb6ba2153c243d197b4a4bc3768",
+    "results/reference-geometry.json": "4338b4b84948195a409a3fbab2e70b1434eca3c1d0d38601eeb85edfc1c909bb",
     "run.py": "1de41cc7651dd06ba17212ef46381b8fbc4356f9d1156ec7880ddaea359d00e7"
   },
   "numpy": "2.1.3",
