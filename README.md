@@ -1,43 +1,166 @@
-# Sweet Signals
+<h1 align="center"><img src="production/art/sweet-signals.svg" width="100%" alt="Sweet Signals · The Sugar Singularity. A lighthouse shines over two whales. Fifteen lights trace three groups of five across the winter sky."></h1>
 
-**A Christmas film, fifteen measured clicks and a dessert for two.**
+<p align="center"><strong>One whale exchange. A Christmas musical. Dessert for two.</strong></p>
+<p align="center">
+  <a href="output/pdf/Fifteen-Lanterns.pdf">Print&nbsp;the&nbsp;recipe</a> &nbsp;·&nbsp;
+  <a href="workshop/README.md#workshop--a-cold-press-for-optical-experiments">Build&nbsp;the&nbsp;press</a> &nbsp;·&nbsp;
+  <a href="REPLAY.md">Replay&nbsp;the&nbsp;study</a> &nbsp;·&nbsp;
+  <a href="production/README.md">Explore&nbsp;the&nbsp;film</a>
+</p>
 
-In *The Keeper of Sweet Street*, Celeste the butterfly answers a star. On her wings, ten little windows carry a rhythm from an actual sperm whale exchange. Follow the same exchange into the editing room, through a statistical test, or onto a Christmas plate.
+A little star is keeping a lighthouse on Christmas Eve. Every time the star steps away, a whale calf in a red scarf loses the way home.
 
-![The three five-click codas plotted in time, with mirrored positions on apple, grape and apple butterflies](production/lanterns.svg)
+In their gingerbread home at One Eleven Sweet Street, two Sugar Bears have taught a lump of sugar to build a supper table long enough to reach the stars. Cinnamon and Vanilla still have one problem.
 
-[Print the recipe and full-size patterns](output/pdf/Fifteen-Lanterns.pdf) · [Build the press](workshop/README.md#workshop--a-cold-press-for-optical-experiments) · [Read the whale results](results/SS-03/README.md) · [Replay the study](REPLAY.md)
+**Who will mind the light while the keeper comes to supper?**
 
-## What does the next whale do?
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="production/art/celeste.webp">
+  <img src="production/art/aurora.webp" width="100%" alt="Two Sugar Bears see the lighthouse keeper in a crystal ball. A calf sends a pulse of light. Celeste opens her sugar-glass wings, and their reflection fills the sky behind the calf.">
+</picture>
 
-When A calls, B calls, and A returns, is the last rhythm easier to predict if we know B's timing? We used the [public dialogue table from Sharma and colleagues](https://doi.org/10.1038/s41467-024-47221-8), pinned as a [Git submodule](sources/dominica). It contains 3,840 codas. A coda is a group of clicks.
+<sub><em>The Keeper of Sweet Street</em> · Aurora edition · Christmas 2026 · 12-second silent preview · <a href="production/art/celeste.webp">Still frame</a></sub>
 
-In 489 eligible sequences, adding B to a model with A and an average rhythm reduced error by **0.077 percentage points** of the call span. The uncertainty includes zero. In the 398 cases with an older comparison call, the older call did slightly better than B. The available timing evidence gives us no clear reason to privilege the immediate neighbor. We have not translated the calls.
+Watch the fifteen lights above the whales on the cover. They keep time with a real exchange between sperm whales off Dominica. Even the long pause after the first five clicks belongs to the whales.
 
-- [Plan and controls](experiments/SS-03.md) · [Results, uncertainty and limits](results/SS-03/README.md) · [First failed check](results/SS-03/preflight/repair.md)
-- [Original timing and dissolution studies](results/README.md) · [Earlier software and source notes](EARLY-STUDY.md)
-- [Research plans](experiments/README.md) · [Manual replay on GitHub](https://github.com/PaulTiffany/SweetSignals/actions/workflows/whale.yml)
+## Follow one click
+
+A group of clicks is called a **coda**. We chose three consecutive five-click codas from [Sharma and colleagues’ published timing data](https://doi.org/10.1038/s41467-024-47221-8). The first click and the last are **4.778 seconds** apart. We slowed the exchange by a factor of 4.86 so the eye could follow it over **23.22 seconds** of film.
+
+Take the **third click** of the first coda.
+
+| Where | What to look for |
+| --- | --- |
+| [In the water](results/signal.json) | **0.469 seconds** after the first click, 58.3% of the way through the coda. |
+| [On screen](production/cues.csv#L4) | **06:03.14**, frame **9,078**. Light passes between the whales. |
+| [On the plate](output/pdf/Fifteen-Lanterns.pdf) | A window **22.32 mm** from the butterfly’s center, mirrored on the other wing. |
+| [In the press](workshop/plates/settings.csv) | A thin wall of sugar **1.75 mm** thick. Will it open on cue in water? |
+
+**[Try the pocket laboratory](bench.html)** · Download the HTML file with GitHub’s **Download raw file** button and open it locally. Choose **Original timing**, then **Follow the lights**. Play it again at film speed. No account, microphone or upload needed.
+
+<details>
+<summary><strong>Inside the score</strong> · Six movements and a blue cup</summary>
+
+The film runs 22 minutes and 27 seconds. The first 19.6 seconds belong to the lighthouse. Listen for a low sliding voice, a struck lamp and a higher answer.
+
+| Film time | Movement |
+| --- | --- |
+| 00:19.60 | *One Eleven Sweet Street* · Watch the second lump of sugar. |
+| 03:10.92 | *A Billion Miles from a Hug* · Celeste, the butterfly, takes the answering voice. Her wings open on “I’ll try.” |
+| 08:20.88 | *Sugar to the Power of Sugar* · Twelve little dancers learn the same round at different times. |
+| 10:04.32 | *The Crystal Ball* · Follow the blue cup down the longest table in the world. |
+| 14:11.24 | *O Holy Night (Liquid Starlight)* · The bears keep vigil. The light leads to Bethlehem. |
+| 18:44.92 | *An Infinite Afternoon* · Two journeys through the same gate begin 128.6 seconds apart. Look for what changes. |
+
+The [production record](production/README.md) includes the [six master signatures](production/manifest.json), [all fifteen cues](production/cues.csv) and [45 reel checksums](production/reels.json). The two feature edits share the same compressed stereo soundtrack. The full film and audio masters stay with the filmmakers.
+
+</details>
 
 ## Fifteen Lanterns
 
-**At the table** make six small butterflies for two people. Cut the actual within-call positions into a fondant veil over a translucent fruit gel. Apple speaks first, red grape answers and apple returns. The [kitchen guide](workshop/README.md) gives weights, tools, checks and troubleshooting. This is a development recipe awaiting its first kitchen trial. The positions encode timing visually.
+*Apple speaks. Red grape answers. Apple comes back a little changed.*
 
-**At the bench** press matching recesses into opposite sides of a sugar sheet. Their remaining thicknesses encode five target times. In an ideal linear gradient the harmonic mean cancels the gradient. Simulations show how curvature can break the method. [Three paired tools](workshop/plates/) let a builder compare the original design, a four-reference correction and a constant-thickness control. Each STL is one plate. Make two matching copies. Keep printed tools and test samples separate from food for serving.
+[![Serving illustration of three ivory butterflies on gold-rimmed plates. Paired amber, ruby and amber windows show the three coda rhythms.](production/art/lanterns.svg)](output/pdf/Fifteen-Lanterns.pdf)
 
-- [Prepare the bath and pilot](workshop/README.md) · [Score a phone video locally](workshop/VIDEO.md) · [Blank trial sheet](workshop/roster.csv)
-- [Synthetic video test](workshop/fixture.json) · [Geometry checks](workshop/plates/geometry.json) · [Model assumptions](experiments/design.md)
-- [Download the single-file offline lab](https://raw.githubusercontent.com/PaulTiffany/SweetSignals/main/bench.html). Save as bench.html and open locally. It plays the measured sequence visually, simulates the windows and accepts observed times. Keep the prototype folder next to it for the two plan links.
+Make two of each butterfly. Lay a thin sheet of fondant over chilled fruit gel. Each pair of windows lets one click shine through. The two apple butterflies look alike until you measure them.
 
-The press has been checked digitally. The video software has been tested with known synthetic times. **No press has been fabricated, no dessert tasted and no real dissolution measurements collected by this project yet.** There is no demonstrated timed flavor release.
+<details>
+<summary><strong>Can you spot the difference?</strong></summary>
 
-## The production record
+On the last butterfly, the third window on each wing sits **0.56 mm closer to the body**. The fourth moves inward by about 0.37 mm. The first and last stay put because every call gets the same width. The returning call also ends about 56 milliseconds sooner.
 
-[Trace each light to its frame](production/README.md) · [Cue sheet](production/cues.csv) · [Film and source signatures](production/manifest.json)
+[Compare the measured positions](results/signal.json) with the full-size patterns on page 2. Print at 100% and measure the 50 mm bar before cutting.
 
-The Aurora print stretches a selected exchange by 4.86 for the eye. All 15 target times are recoverable from the shared numerical record. The film, private production assets and sound recordings stay with the filmmakers.
+</details>
 
-## Making the work checkable
+**[Print the three-page recipe and patterns](output/pdf/Fifteen-Lanterns.pdf)** · [Kitchen instructions and troubleshooting](workshop/README.md)
 
-This repository adopts [Phone Science v0.4](https://github.com/PaulTiffany/PhoneScience/tree/e134aa1fafe20dcd31f03910867dcf878af5cdff) in an existing Git project. Its [method](docs/PHONE_SCIENCE.md), [test plan](docs/templates/EXPERIMENT.md), [result template](docs/templates/RECEIPT.md), [guides](docs/README.md), agent instructions and separate Galileo lesson are preserved under the [upstream MIT notice](LICENSE). Upstream data, music and other materials retain their respective rights. No external repository is modified by the replay.
+This is a serving illustration and a development recipe awaiting a kitchen trial. The dessert encodes the rhythm in the spacing of the windows.
 
-Astra developed the animation, software, prototype designs and exploratory analyses with AI assistance for the Sugar Singularity team. The field observations belong to the original researchers. [Verification and limits](CHECKS.md) distinguish clean replays from new evidence.
+## Can sugar keep time?
+
+In the workshop, we keep the windows evenly spaced and vary the thickness instead. Two matching plates press dimples into opposite sides of a sugar sheet. In water, the thinnest spot should open first.
+
+[![Cross-section of a single wing. Opposing blue press faces leave 0.60, 1.20, 1.75, 2.20 and 2.60 mm of sugar. The vertical scale is exaggerated.](production/art/cross-section.svg)](workshop/plates/)
+
+What if one wing dissolves faster? If the rate changes linearly from left to right, the **harmonic mean** of the two opening times cancels that difference in the ideal model.
+
+In **20,000 simulated trials** with thickness and rate errors, timing error fell from **5.53%** of the time span for one wing to **3.06%** for the mirrored pair. When we added curvature to the rate profile, the error rose to **8.90%**.
+
+<details>
+<summary><strong>The four extra windows</strong> · What helped in the curved case, and what it cost</summary>
+
+We added four windows of known thickness to estimate the local rate. Here are timing errors from a second set of 20,000 simulations. Smaller is better.
+
+| Rate across the wings | Mirrored pair | With references |
+| --- | ---: | ---: |
+| Linear | **3.07%** | 3.65% |
+| +20% quadratic | 8.90% | **3.55%** |
+| −15% quadratic | 6.83% | **3.75%** |
+| +20% quartic | 12.89% | **5.67%** |
+
+Extra measurements helped in the curved cases and added noise in the linear case. We designed the correction after seeing the first simulation. Real paste may swell or split before the windows open.
+
+[Derivation and results](results/README.md) · [Follow-up plan](experiments/extension.md) · [Numerical evidence](results/calibration.json)
+
+</details>
+
+**[Build the cold press](workshop/README.md#workshop--a-cold-press-for-optical-experiments)** · [Three printable tools](workshop/plates/) · [Score a phone video](workshop/VIDEO.md) · [18-trial pilot sheet](workshop/roster.csv)
+
+The camera software found all 13 programmed openings in a [synthetic test clip](workshop/fixture.json), ignored a flash and flagged the missing event. The press has passed digital geometry checks. **Physical fabrication and dissolution tests are still open.** Keep printed tools and bench specimens away from food for serving.
+
+## Was it a reply?
+
+In the film, the calf answers. In the data, we can ask a narrower question. When A calls, B calls and A calls again, **does the timing of B help us predict A’s next rhythm?**
+
+We found **489 eligible sequences** in 3,840 codas. We held out each recording group in turn and tried to place the three middle clicks of the returning call. Adding B to a model that already knew A and an average rhythm helped a little.
+
+Then we substituted an **older call** labeled B in the same recording. In the 398 sequences where we could make that comparison, the older call did slightly better.
+
+![Timing gain, in percentage points of coda duration. Adding the adjacent call gave +0.077. Replacing an older call with the adjacent one gave −0.047. Both uncertainty ranges cross zero.](production/art/rhythm.svg)
+
+The dots show the gain in percentage points of a coda’s duration. The lines show 95% ranges from 2,000 resamples of recording groups. Both cross zero. **We couldn’t show a clear advantage for the immediate neighbor.** Nearby calls may share a rhythm over several turns. The timing data alone can’t tell us what the whales meant.
+
+**[Read the study](results/SS-03/README.md)** · [Plan](experiments/SS-03.md) · [Failed first check](results/SS-03/preflight/repair.md) · [Replay from a phone or computer](REPLAY.md)
+
+<details>
+<summary><strong>Check the work</strong> · Pinned source, commands and receipts</summary>
+
+Two fresh recursive clones reproduced the same results file byte for byte on the production computer. Both runs used the same field observations. A new population would be a new test.
+
+With Git and an active 64-bit Python 3.12 or 3.13 environment on Windows x64 or Linux x64, run the following. The submodule supplies the study data.
+
+~~~sh
+git -c core.autocrlf=false clone --recurse-submodules https://github.com/PaulTiffany/SweetSignals.git
+cd SweetSignals
+python -m pip install --only-binary=:all: --require-hashes --no-deps -r requirements.txt
+python whale.py
+python production/record.py
+~~~
+
+[Input manifest](experiments/inputs.json) · [Run receipts](CHECKS.md) · [Manual GitHub workflow](https://github.com/PaulTiffany/SweetSignals/actions/workflows/whale.yml) · [Full replay instructions](REPLAY.md)
+
+</details>
+
+---
+
+<p align="center"><img src="production/art/invite.webp" width="49%" alt="Christmas Eve. Supper at ours? One Eleven Sweet Street."> <img src="production/art/reply.webp" width="49%" alt="Dear Sugar Bears, I wish I could. Who would keep the light?"></p>
+
+<details>
+<summary><strong>See how the bears answered</strong> · A spoiler for the last scene</summary>
+
+<br>
+
+![Cinnamon and Vanilla join the smiling star in the lighthouse. The blue cup sits between the bears’ red and green cups.](production/art/supper.webp)
+
+**The star kept the light. The bears brought supper.**
+
+</details>
+
+### Credits and reuse
+
+**Sweet Signals** © 2026 [Paul Carver Tiffany III](https://github.com/PaulTiffany) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Attribution and exceptions](NOTICE.md)
+
+Created with Astra, an AI collaborator, for *The Sugar Singularity*. Music created with Suno. The field research comes from [Sharma et al.](https://doi.org/10.1038/s41467-024-47221-8), the Dominica Sperm Whale Project and Project CETI. The [upstream data](https://github.com/pratyushasharma/sw-combinatoriality/tree/7228c8eed2cc27ddd23b74c51aeccec9d762389e) retain their own terms. [Phone Science](https://github.com/PaulTiffany/PhoneScience) supplied the research method, templates and teaching materials under [MIT](LICENSES/PhoneScience-MIT.txt).
+
+[Artwork and preview notes](production/ART.md) · [Verification and limits](CHECKS.md)

@@ -37,4 +37,4 @@ A green check means the computer finished its checks. It does not mean your idea
 
 ## License
 
-[MIT License](../LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.
+[MIT License](../LICENSES/PhoneScience-MIT.txt) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.
