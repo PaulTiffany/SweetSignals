@@ -1,0 +1,35 @@
+{
+  "classification": "exploratory",
+  "command": "python whale.py",
+  "commit": "9b42167fa9f12a9de51df42ab1f1949118ed73a3",
+  "dataset": {
+    "actual_bytes": 500380,
+    "actual_commit": "7228c8eed2cc27ddd23b74c51aeccec9d762389e",
+    "actual_sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "bytes": 500380,
+    "commit": "7228c8eed2cc27ddd23b74c51aeccec9d762389e",
+    "doi": "10.1038/s41467-024-47221-8",
+    "file": "data/sperm-whale-dialogues.csv",
+    "module": "sources/dominica",
+    "rights": "Public research repository. No general dataset license found. Link and retrieve from producer. Do not mirror or relicense.",
+    "sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+    "study": "SS-03",
+    "units": "seconds for TsTo, Duration and ICI fields",
+    "url": "https://github.com/pratyushasharma/sw-combinatoriality.git"
+  },
+  "date_utc": "2026-12-22T00:11:36.132556+00:00",
+  "inputs": {
+    "experiments/SS-03.md": "9e21f35b85311593f109c04b816c6630bfa37ca388392eac85d0230a6f9ba826",
+    "experiments/inputs.json": "bb7315f334f8d0f0399d8283cca91460b53a7abcfbd186b75da9a443e317dc62",
+    "results/dialogue.json": "c26b6b9b7ae8650b12c320636cf347f20502b8e377da10ff331d86c21e209345",
+    "whale.py": "813899a82029a228ca905f5eb9e174553c9b5f5d1743eaa5a8391ece73c5218b"
+  },
+  "numpy": "2.1.3",
+  "platform": "Windows",
+  "python": "3.13.4",
+  "reference_sha256": "2d093768dce3764804a28e187e2c8eeba9c6ba0b6cc83ec8dc886885ef277b7c",
+  "run": "local",
+  "seconds": 3.0472849999787286,
+  "seed": 11103,
+  "stage": "complete"
+}

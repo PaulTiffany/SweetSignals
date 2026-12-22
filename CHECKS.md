@@ -9,3 +9,8 @@
 - **Measurement.** The FFmpeg fixture uses nonuniform presentation times, a single-frame flash and one missing event. [Recorded output](workshop/fixture.json). The roster reducer separately tests ideal linear gradients, incorrect order, missing trials and nonfinite data. All fixture measurements are artificial and excluded from any physical result. [Interface checks](workshop/VIDEO.md). The desktop browser test is not a phone usability study.
 
 See [replay instructions](REPLAY.md) for version and data verification. A future bench report should retain the original roster, exclusions, section photographs, calibration, uncertainty, clips where permitted and a separate [review record](docs/templates/RECEIPT.md).
+## Fresh checkout receipts
+
+Both recursive clones came from GitHub and used separate input checkouts on the same Windows computer. [First replay](results/SS-03/replays/9b42167/manifest.json) · [Second replay](results/SS-03/replays/fd1ce96/manifest.json). The second also regenerated the three tool meshes, settings, geometry report and synthetic optical test report byte for byte. No biological field observations were added. The [complete build revision](https://github.com/PaulTiffany/SweetSignals/commit/fd1ce966f565d621b46801de4ba2872d7871785d) predates this documentation update.
+
+Each replay folder retains its own manifest, validation record and original checksum list. To reconstruct either bundle, place copies of the unchanged [results.json](results/SS-03/results.json) and [summary.md](results/SS-03/summary.md) beside those three files in a temporary directory. Verify against that run's SHA256SUMS. The two shared files are stored once.
