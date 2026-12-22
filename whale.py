@@ -46,7 +46,7 @@ def read_rows(raw):
     for k,r in enumerate(reader):
         rec, label, t, d = r["REC"], r["Whale"], float(r["TsTo"]), float(r["Duration"])
         count = int(r["nClicks"])
-        require(None not in r and len(rec)>=6 and label and math.isfinite(t) and math.isfinite(d) and d>0 and count>=2, "metadata")
+        require(None not in r and len(rec)>=6 and label and math.isfinite(t) and math.isfinite(d) and ((d>0 and count>=2) or (count==1 and d==0)), "metadata")
         v = None
         if count == 5:
             x = [float(r[f"ICI{j}"]) for j in range(1,5)]
