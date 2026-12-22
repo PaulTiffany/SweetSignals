@@ -90,9 +90,9 @@ In **20,000 simulated trials** with thickness and rate errors, timing error fell
 <details>
 <summary><strong>The four extra windows</strong> · What helped in the curved case, and what it cost</summary>
 
-We added four windows of known thickness to estimate the local rate. Here are timing errors from a second set of 20,000 simulations. Smaller is better.
+We added four windows of known thickness to estimate the local rate. Here are timing errors from a second set of 20,000 simulations. The middle column uses the mirrored pair alone. The last adds the four reference windows. Smaller is better.
 
-| Rate across the wings | Mirrored pair | With references |
+| Rate | Pair | With refs |
 | --- | ---: | ---: |
 | Linear | **3.07%** | 3.65% |
 | +20% quadratic | 8.90% | **3.55%** |
@@ -156,6 +156,14 @@ python production/record.py
 **The star kept the light. The bears brought supper.**
 
 </details>
+
+## One more Christmas
+
+There was one question left after the credits.
+
+*Had the keeper ever seen her own light from the sea?*
+
+[**Once Around the Island**](production/ISLAND.md) · A story you can play with two strips of paper and a window.
 
 ### Credits and reuse
 

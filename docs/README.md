@@ -1,4 +1,10 @@
+[Sweet Signals](../README.md)  /  Learning with Phone Science
+
 # Phone Science
+
+> **Here for the whales?** Try the [missing-click question](../REPLAY.md) with no account. Then compare [the plan](../experiments/SS-03.md), [the failed first check](../results/SS-03/preflight/repair.md) and [the result](../results/SS-03/README.md). The rolling-ball lesson below teaches the same method from the beginning.
+>
+> This is the teaching library from [Phone Science v0.4](https://github.com/PaulTiffany/PhoneScience/tree/e134aa1). The project links on this page are local to Sweet Signals.
 
 **Do science from your phone. No coding skills needed.**
 

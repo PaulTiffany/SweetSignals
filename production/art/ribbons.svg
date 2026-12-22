@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="175mm" height="77mm" viewBox="0 0 175 77">
+<title id="title">Cinnamon and Vanilla · two ribbons at actual size</title>
+<desc id="desc">Two 165 by 24 millimeter masks with five pinhole targets each. The first runs forwards. The second is reversed. A separate bar measures 50 millimeters.</desc>
+<g transform="translate(5 4)"><rect width="165" height="24" fill="#612331"/>
+<text x="5" y="6.5" font-family="Georgia,serif" fill="#fff5ce" font-size="4.3" text-anchor="start">Cinnamon</text>
+<text x="160" y="20" font-family="Georgia,serif" fill="#fff5ce" font-size="3.9" text-anchor="end">hold still</text>
+<path d="M55 0v4 M110 0v4 M55 24v-4 M110 24v-4" stroke="#fff7d0" stroke-width=".4"/>
+<circle cx="55.00000" cy="12" r=".7" fill="white"/>
+<circle cx="71.62301" cy="12" r=".7" fill="white"/>
+<circle cx="87.06435" cy="12" r=".7" fill="white"/>
+<circle cx="98.42258" cy="12" r=".7" fill="white"/>
+<circle cx="110.00000" cy="12" r=".7" fill="white"/>
+</g>
+<g transform="translate(5 33)"><rect width="165" height="24" fill="#124448"/>
+<text x="5" y="6.5" font-family="Georgia,serif" fill="#fff5ce" font-size="4.3" text-anchor="start">Vanilla</text>
+<text x="160" y="20" font-family="Georgia,serif" fill="#fff5ce" font-size="3.9" text-anchor="end">slide right →</text>
+<path d="M55 0v4 M110 0v4 M55 24v-4 M110 24v-4" stroke="#fff7d0" stroke-width=".4"/>
+<circle cx="110.00000" cy="12" r=".7" fill="white"/>
+<circle cx="94.71167" cy="12" r=".7" fill="white"/>
+<circle cx="79.46143" cy="12" r=".7" fill="white"/>
+<circle cx="67.27291" cy="12" r=".7" fill="white"/>
+<circle cx="55.00000" cy="12" r=".7" fill="white"/>
+</g>
+<path stroke="#0a142c" stroke-width=".38" d="M5 67h50M5 65v4M55 65v4"/>
+<text x="30" y="74" font-family="Georgia,serif" fill="#14223b" font-size="3.7" text-anchor="middle">50 mm</text>
+<text x="170" y="69" font-family="Georgia,serif" fill="#222232" font-size="4" text-anchor="end">Once Around the Island   ·   Sweet Signals</text>
+</svg>

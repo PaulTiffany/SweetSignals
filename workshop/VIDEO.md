@@ -1,6 +1,12 @@
-# From phone footage to a pilot report
+[Sweet Signals](../README.md)  /  [Workshop](README.md)  /  Camera
+
+# Was that a hole or a flash?
 
 [Return to build guide](README.md) · [Recording sheet](roster.csv) · [Offline calculator](../bench.html) · [Original pilot notes](../experiments/bench.md)
+
+A thin patch of sugar can transmit light while it is still intact. A bubble can look like a hole. The camera gives you a moment to inspect. The second view tells you whether water had a way through.
+
+**First time here?** [Try the artificial clip](#reproduce-the-software-check) before making any samples. A coupon is one pressed test piece.
 
 Record the coupon only. Exclude faces, conversations, private screens and location details. Keep video, timestamps and the marking page local. The marking page contains an actual video frame. The software does not upload anything.
 
@@ -10,7 +16,7 @@ Use a fixed support, a backlight with no visible flicker, locked focus and expos
 
 Check a known through-hole and intact control. Use a second oblique view with a patterned background to distinguish visibility from an actual water-filled path. If observers cannot tell them apart, report an optical failure. A second person can score masked specimen IDs without seeing the target or first scorer. Keep both sets of observations and record any adjudication.
 
-### Manual scoring
+## Manual scoring
 
 Use a player that shows frame presentation times. Record complete immersion as time zero. For every station identify the first frame of a continuous 0.20 s period with a visible through-path confirmed by the second view. Also retain the time of the previous intact frame. The event lies between those times. Subtract time zero once. Never infer seconds by dividing frame number by nominal frame rate in a variable-rate video.
 
@@ -18,23 +24,45 @@ Keep left and right in physical order from the body outward, even on a reversed 
 
 ## Assisted scoring on a computer
 
+### Match the roster before you mark
+
+| Example | Sites plus controls | Option |
+| --- | --- | --- |
+| P01 · window | 10 + 2 | none |
+| P03 · constant | 10 + 2 | none |
+| P04 · references | 14 + 2 | `--refs` |
+
+The commands below follow **P04**, a back view. Find the physical left edge from the specimen label, even if it appears on the right of your screen.
+
 Use the [replay environment](../REPLAY.md), FFmpeg and ffprobe on PATH. Choose a clear frame near immersion before any openings. For example, if it is 1.4 seconds after the first frame, run the following in the repository root. Use the full path to a private clip if it is elsewhere.
 
 ~~~sh
-python workshop/readfilm.py preview trial.mp4 1.4 marks.html --refs
+python workshop/readfilm.py preview P04.mp4 1.4 marks.html --refs
 ~~~
 
 Omit **--refs** for the ten-window or constant designs. Use a fresh destination. Open marks.html in a browser, zoom to see centers, then follow the labels. Click on each center. Mark the opaque tab for **blocked** and the unobstructed region for **clear**. Use Undo to correct errors. Enter the complete immersion timestamp relative to the first frame. This may differ from 1.4. Save points.json and supply its actual path.
 
 ~~~sh
-python workshop/readfilm.py score trial.mp4 points.json run/P01
+python workshop/readfilm.py score P04.mp4 points.json run/P04
 ~~~
+
+### Read the candidate file
 
 The source digest must match. The tool checks frame timestamps, decode count and geometry. It stops on gaps over 100 ms after immersion, overlapping sampling boxes or less than 40 gray levels of control contrast. It takes the median of a 5 × 5 box for each point. Each frame's blocked patch defines zero and clear patch defines one. A candidate needs a dark baseline for two frames and at least 0.20 s continuously at or above 0.70. Both thresholds are provisional. No fitting to the five target times.
 
 - **trace.csv** contains elapsed time, normalized optical signals and both raw 8-bit references.
 - **candidates.json** gives the last below-threshold time and first sustained bright frame, any return below threshold and the input digests. These times already have immersion subtracted. Review each event in the second view. The first crossing may be a bubble or thinning. Keep the optical estimate and your final observation separately.
 - If no sustained event is visible, do not fill it from the target or the other wing. Preserve partial times and mark the coupon as failed, explaining the censoring or rejection. An early bright region, broken edge or uncertain origin can invalidate a trial.
+
+### Read one trace by hand
+
+In the synthetic clip, immersion is set at **0.050 s** after the first frame. At site L1 the last dark frame is at 0.450 s and the first sustained bright frame is at 0.525 s. The [fixture generator](test_film.py) places that change at frame 9.
+
+- Subtract the origin from both times. The interval is **0.400–0.475 s** after immersion.
+- The program reports `first_above_s` as **0.475**. Copying that value and subtracting 0.050 again would move the event 50 ms early.
+- The 0.20 s persistence test makes us wait for evidence. The reported time stays at the start of the bright run.
+
+These are programmed changes in pixels. The synthetic result does not belong in the physical roster.
 
 ## Reduce the pilot
 
@@ -49,8 +77,14 @@ The first command tests the reducer in memory. The second expects the 18-row ros
 
 ## Reproduce the software check
 
+Use an unused output directory. Run from the repository root with Python, NumPy, FFmpeg and ffprobe available.
+
 ~~~sh
 python workshop/test_film.py run/synthetic
 ~~~
 
+Open `run/synthetic/scores/candidates.json`. Expect a candidate at **L1**, and **no sustained crossing** at **Rref_outer**. Check `run/synthetic/checks.json` against the [published fixture](fixture.json). Your FFmpeg version may differ.
+
 The [test](test_film.py) generates a 70-frame FFV1 movie with unequal frame durations, thirteen programmed openings, one missing opening, a one-frame flash and changing illumination. It also tests an already bright region and a wrong recording. The [saved check](fixture.json) shows the thirteen recovered times matched the encoded onset frames. This checks the timestamp and scoring implementation only. There is no physical sugar footage in these results. A Chromium check at widths 320, 360 and 1080 found no page overflow. The 1080-pixel check clicked all sixteen centers and recovered the exact point list, timestamp and file digest. No physical phone or accessibility study has been conducted.
+
+[Return to the press](README.md#workshop--a-cold-press-for-optical-experiments) · [Review the test plan](../experiments/bench.md) · [Record a result](../docs/templates/RECEIPT.md)
