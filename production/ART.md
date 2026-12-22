@@ -29,6 +29,18 @@ Try the [third-click calculation](README.md#find-the-third-click). On the previe
 
 The 25 fps source was sampled every second frame, keeping its playback speed. FFmpeg encoded 150 frames at 12.5 fps into a silent 824 × 412 animated WebP. The [invitation](art/invite.webp) and [reply](art/reply.webp) use frames 11,761 and 12,290 at 760 × 380. The two 1000 × 500 stills use source frames [10,732](art/celeste.webp) and [33,052](art/supper.webp), counted from zero. All images and the clip are covered by the [project credit and license](../NOTICE.md). The public record excludes the full-length prints, sound recordings and production drafts.
 
+## The painted preview
+
+[The vigil](art/vigil.webp) collects three equal passages from Starlight. Each lasts 3.6 seconds. At 50 fps, use 180 source frames, keeping one in four. The source counts start at zero.
+
+| First frame | Film time | Passage |
+| ---: | ---: | :--- |
+| 42,526 | 14:10.52 | The watch changes from the miniature set to painted paper. |
+| 45,568 | 15:11.36 | The Holy Family, with a lamb on either side of the manger. |
+| 50,710 | 16:54.20 | The bears bow together. |
+
+The silent WebP contains 135 frames at 80 milliseconds each, 736 × 368 pixels. [The still](art/bethlehem.webp) comes from frame 45,638 at 15:12.76. [Read the painted score](VIGIL.md) for the music behind the cuts.
+
 ## Regenerate the vector figures
 
 For the duet and paper pattern, use `python production/ribbons.py`. It needs only Python and the saved [phases](../results/signal.json). Both drawing scripts replace their own SVGs, so work in a copy if you are comparing editions.

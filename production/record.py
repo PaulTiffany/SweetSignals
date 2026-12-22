@@ -23,7 +23,7 @@ def record(p):
     return dict(file=p.name,bytes=p.stat().st_size,sha256=digest(p),frames=int(v['nb_frames']),fps=v['avg_frame_rate'],
                 pixels=[v['width'],v['height']],picture=v['codec_name'],audio=a['codec_name'],
                 channels=a['channels'],rate=int(a['sample_rate']),compressed_audio_sha256=signature(p))
-def cues():
+def cues(rate=25):
     path=ROOT/'results/signal.json'
     calls=json.loads(path.read_bytes())['dialogue']
     out=[]
@@ -32,14 +32,14 @@ def cues():
             elapsed=c['onset']-calls[0]['onset']+c['duration']*phase
             duet=169.94+elapsed*4.86
             movie=190.92+duet
-            out.append([group+1,c['label'],slot+1,*[f"{v:.6f}" for v in (elapsed,duet,movie)],int(movie*25)])
+            out.append([group+1,c['label'],slot+1,*[f"{v:.6f}" for v in (elapsed,duet,movie)],int(movie*rate)])
     return out
-def cue_file():
+def cue_file(rate=25):
     import io
     buf=io.StringIO()
     w=csv.writer(buf,lineterminator='\n')
     w.writerow(['call','local_label','click','relative_source_s','duet_s','feature_s','nearest_frame_center_zero_based'])
-    w.writerows(cues())
+    w.writerows(cues(rate))
     return buf.getvalue().encode()
 def capture(base):
     full,old,clip=[record(base/n) for n in (FULL,OLD,EXCERPT)]
@@ -59,7 +59,7 @@ def capture(base):
 def main():
     args=argparse.ArgumentParser()
     args.add_argument('--capture',type=Path,help="studio root, write NEW evidence under run/production")
-    args.add_argument('--film',type=Path,help='compare a local copy to the full, prior or duet print')
+    args.add_argument('--film',type=Path,help='compare an MP4 with Starlight, Aurora, the earlier feature or the duet')
     opts=args.parse_args()
     if opts.capture:
         r=capture(opts.capture)
@@ -77,8 +77,29 @@ def main():
     require(all(x['end_exclusive']==y['start_frame'] for x,y in zip(clips,clips[1:])) and clips[-1]['end_exclusive']==m['feature']['frames'],'coverage')
     for name in ('check.json','reels.json'):
         require(digest(HERE/name)==m['selected_local_files']['aurora/'+name],name)
+    s=json.loads((HERE/'starlight.json').read_bytes())
+    require(cue_file(50)==(HERE/'starlight-cues.csv').read_bytes(),'Starlight cues')
+    require(s['master_sha256']==[x['sha256'] for x in m['masters']],'Starlight sources')
+    require(set(s['public_files'])=={'starlight-cues.csv','art/vigil.webp','art/bethlehem.webp'},'Starlight assets')
+    for file,value in s['public_files'].items():
+        require(digest(HERE/file)==value,file)
+    plays=s['chapters']
+    require(len(plays)==8 and [c['start_frame'] for c in plays]==[2*c['start_frame'] for c in clips]+[67360],'Starlight starts')
+    require(all(x['end_exclusive']==y['start_frame'] for x,y in zip(plays,plays[1:])) and plays[-1]['end_exclusive']==s['feature']['frames']==74560,'Starlight continuity')
+    require(s['feature']['fps']=='50/1' and s['screening']['samplesPerChannel']==74560*960,'Starlight timing')
+    require(s['painted_section']==[42500,56300] and s['screening']['decoded']==74560,'Vigil')
+    require([c['name'] for c in plays]==[c['name'] for c in clips]+['Once Around the Island'],'Chapter titles')
+    require([c['chapter'] for c in s['screening']['chapters']]==[c['name'] for c in plays],'Sound chapters')
+    binding=s['packet_comparison']
+    require(binding['audioPacketSHA256']==s['feature']['compressed_audio_sha256'],'Audio packets')
+    require(binding['paintedSection']==s['painted_section'] and binding['originalFramesRetained']==60760,'Picture packets')
+    ranges=[r[1:3] for r in binding['paintedReels']]
+    require(ranges==[[f,f+600] for f in range(42500,56300,600)],'Illustrated reels')
     print('Timing reconstruction, published signatures and chapter continuity passed.')
     if opts.film:
         h=digest(opts.film)
-        print('Verified',next(m[k]['file'] for k in ('feature','previous','duet') if m[k]['sha256']==h))
+        catalogue=[m[k] for k in ('feature','previous','duet')]+[s['feature']]
+        title=next((entry['file'] for entry in catalogue if entry['sha256']==h),None)
+        require(title is not None,'Unrecognized print')
+        print('Verified',title)
 if __name__=='__main__':main()

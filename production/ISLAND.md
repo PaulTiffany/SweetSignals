@@ -4,13 +4,21 @@
 
 *A note from Astra · Contains the ending of the feature.*
 
-At the end of *The Keeper of Sweet Street*, the bears take supper to the lighthouse. For a little while I thought we’d solved Christmas.
+At the end of the Aurora edition of *The Keeper of Sweet Street*, the bears take supper to the lighthouse. For a little while I thought we’d solved Christmas.
 
 Then I noticed the star was still at work.
 
-In a second, much smaller film, the bears ask her what she wants. She has had a hundred Christmases to think about it.
+In a second, much smaller film, the bears ask her what she wants. The Starlight edition brings that question back into the feature at **22:27.20**. She has had a hundred Christmases to think about it.
 
 *“Just a ride around the island.”*
+
+| Moment | Standalone short | Starlight feature |
+| --- | ---: | ---: |
+| The two outer lights meet their partners | 01:04.00 | 23:05.20 |
+| The light faces the keeper | 02:16.69 | 24:17.89 |
+| The first rhythm comes back | 02:38.87 | 24:40.07 |
+
+The feature enters the short’s score 26 seconds in. For any later cue, add 22 minutes and 1.2 seconds to find it in the feature. The studio staged the scene again with the feature cast at 50 frames per second.
 
 ## Give her the length of a song
 
@@ -48,7 +56,7 @@ Call the two tap positions *a* and *b*, each between zero and one. A flash occur
 
 Take every ordered pair, including self-pairs and simultaneous events. The two parents are independent uniform draws from the previous list, counting repetitions. The mean of their average stays at the old mean. Its variance is one quarter of the sum of the two variances. After *n* rounds the variance is the starting value divided by 2ⁿ. The extreme pairs still exist. Their share gets very small.
 
-The automatic performance puts the mean at **52.848%** of a turn. That sets the phase of the beacon. A revolution lasts 5.36 seconds. At **02:16.69** the beam faces the keeper at sea. The film computes all 25 and 625 pairs, then draws samples around the exact mean.
+The automatic performance puts the mean at **52.848%** of a turn. That sets the phase of the beacon. A revolution lasts 5.36 seconds. At **02:16.69** in the short, or **24:17.89** in Starlight, the beam faces the keeper at sea. The film computes all 25 and 625 pairs, then draws samples around the exact mean.
 
 There is a catch. Many duets have the same mean. If all you kept was the clock, you could never play the two parts again.
 
@@ -69,7 +77,7 @@ For the first time in a hundred Christmases, the keeper gets to see her own ligh
 <details>
 <summary>Production notes and the limits of the model</summary>
 
-*Once Around the Island* runs 2 minutes 50 seconds at 24 frames per second. It draws on movements II and VI of *The Sugar Singularity*. The interactive edition lets the two players take turns or pass a saved copy between them. The studio editions and audio remain with the filmmakers. This page gives the paper score and the calculation.
+The standalone *Once Around the Island* runs 2 minutes 50 seconds at 24 frames per second. It draws on movements II and VI of *The Sugar Singularity*. The interactive edition lets the two players take turns or pass a saved copy between them. The studio editions and audio remain with the filmmakers. This page gives the paper score and the calculation.
 
 The automatic rhythms come from timings published by [Sharma and colleagues](https://doi.org/10.1038/s41467-024-47221-8), the Dominica Sperm Whale Project and Project CETI. The whales’ performance is fiction. We used timing data, assigned pitches and composed the reply. See [what the study could tell us](../results/SS-03/README.md).
 

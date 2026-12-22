@@ -38,7 +38,9 @@ For a new run, compare the scores as described in the [replay guide](REPLAY.md).
 
 ## Picture and music
 
-**The feature.** The [studio capture](production/manifest.json) read six master recordings and three MP4s. It compared the compressed audio streams, regenerated the fifteen cue targets and recorded chapter boundaries. The [public check](production/README.md#check-a-print) works without the private media. A matching cue time tells you when to look. The camera can still be looking elsewhere.
+**Starlight.** The [current record](production/starlight.json) counts 74,560 frames and eight chapters. The painted movement replaces an interval of picture between two keyframes. The studio compared all compressed audio packets and all picture packets outside that interval before and after assembly. The [public checker](production/record.py) verifies the two editions’ cue sheets, the illustrated preview and still, the 23 reel intervals and chapter arithmetic. Full playback checks require the local print.
+
+**Earlier editions.** The [studio capture](production/manifest.json) read six master recordings and three MP4s. It compared the compressed audio streams, regenerated the fifteen cue targets and recorded chapter boundaries. The [public check](production/README.md#check-a-print) works without the private media. A matching cue time tells you when to look. The camera can still be looking elsewhere.
 
 **The short.** The [paper score](production/ISLAND.md) uses two rows from the same timing record. The [drawing script](production/ribbons.py) checks the two opposite lights at the midpoint, recovers both rhythms from the 25 positions and times, and verifies that the 625-pair round halves the variance. That is a calculation on ideal points. The paper masks and the imagined sugar mechanism have yet to be tested physically.
 

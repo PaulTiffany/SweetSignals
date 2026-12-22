@@ -32,7 +32,7 @@ Take the **third click** of the first coda.
 | Where | What to look for |
 | --- | --- |
 | [In the water](results/signal.json) | **0.469 seconds** after the first click, 58.3% of the way through the coda. |
-| [On screen](production/cues.csv#L4) | **06:03.14**, frame **9,078**. Light passes between the whales. |
+| [On screen](production/starlight-cues.csv#L4) | **06:03.14**, Starlight frame **18,157**. Light passes between the whales. |
 | [On the plate](output/pdf/Fifteen-Lanterns.pdf) | A window **22.32 mm** from the butterfly’s center, mirrored on the other wing. |
 | [In the press](workshop/plates/settings.csv) | A thin wall of sugar **1.75 mm** thick. Will it open on cue in water? |
 
@@ -41,7 +41,7 @@ Take the **third click** of the first coda.
 <details>
 <summary><strong>Inside the score</strong> · Six movements and a blue cup</summary>
 
-The film runs 22 minutes and 27 seconds. The first 19.6 seconds belong to the lighthouse. Listen for a low sliding voice, a struck lamp and a higher answer.
+The **Starlight edition** runs **24 minutes and 51.2 seconds**. The first 19.6 seconds belong to the lighthouse. Listen for a low sliding voice, a struck lamp and a higher answer.
 
 | Film time | Movement |
 | --- | --- |
@@ -49,10 +49,19 @@ The film runs 22 minutes and 27 seconds. The first 19.6 seconds belong to the li
 | 03:10.92 | *A Billion Miles from a Hug* · Celeste, the butterfly, takes the answering voice. Her wings open on “I’ll try.” |
 | 08:20.88 | *Sugar to the Power of Sugar* · Twelve little dancers learn the same round at different times. |
 | 10:04.32 | *The Crystal Ball* · Follow the blue cup down the longest table in the world. |
-| 14:11.24 | *O Holy Night (Liquid Starlight)* · The bears keep vigil. The light leads to Bethlehem. |
+| 14:11.24 | *O Holy Night (Liquid Starlight)* · The sea turns to painted paper. Follow one spark to Bethlehem. |
 | 18:44.92 | *An Infinite Afternoon* · Two journeys through the same gate begin 128.6 seconds apart. Look for what changes. |
 
-The [production record](production/README.md) includes the [six master signatures](production/manifest.json), [all fifteen cues](production/cues.csv) and [45 reel checksums](production/reels.json). The two feature edits share the same compressed stereo soundtrack. The full film and audio masters stay with the filmmakers.
+**22:27.20** · The music box opens. [*Once Around the Island*](production/ISLAND.md) has become the final chapter. Each bear has five notes to spend.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="production/art/bethlehem.webp">
+  <img src="production/art/vigil.webp" width="100%" alt="The three-dimensional lighthouse changes into a drawing. Mary and Joseph bend over the Child. The two bears bow before a candle.">
+</picture>
+
+<sub>O Holy Night · Three silent excerpts from Starlight · <a href="production/art/bethlehem.webp">Still frame</a> · <a href="production/VIGIL.md">The painted score</a></sub>
+
+The [production record](production/README.md) links the [eight chapters](production/starlight.json), [all fifteen cues at 50 frames per second](production/starlight-cues.csv) and the [six master signatures](production/manifest.json). The film and music masters stay with the filmmakers.
 
 </details>
 
@@ -147,7 +156,7 @@ python production/record.py
 <p align="center"><img src="production/art/invite.webp" width="49%" alt="Christmas Eve. Supper at ours? One Eleven Sweet Street."> <img src="production/art/reply.webp" width="49%" alt="Dear Sugar Bears, I wish I could. Who would keep the light?"></p>
 
 <details>
-<summary><strong>See how the bears answered</strong> · A spoiler for the last scene</summary>
+<summary><strong>See how the bears answered</strong> · A spoiler for An Infinite Afternoon</summary>
 
 <br>
 
@@ -159,11 +168,11 @@ python production/record.py
 
 ## One more Christmas
 
-There was one question left after the credits.
+When the bears arrived with supper, we thought the film was over. Then we noticed the keeper was still at work.
 
 *Had the keeper ever seen her own light from the sea?*
 
-[**Once Around the Island**](production/ISLAND.md) · A story you can play with two strips of paper and a window.
+[**Once Around the Island**](production/ISLAND.md) · The last chapter of Starlight. You can play it with two strips of paper and a window.
 
 ### Credits and reuse
 
@@ -171,4 +180,4 @@ There was one question left after the credits.
 
 Created with Astra, an AI collaborator, for *The Sugar Singularity*. Music created with Suno. The field research comes from [Sharma et al.](https://doi.org/10.1038/s41467-024-47221-8), the Dominica Sperm Whale Project and Project CETI. The [upstream data](https://github.com/pratyushasharma/sw-combinatoriality/tree/7228c8eed2cc27ddd23b74c51aeccec9d762389e) retain their own terms. [Phone Science](https://github.com/PaulTiffany/PhoneScience) supplied the research method, templates and teaching materials under [MIT](LICENSES/PhoneScience-MIT.txt).
 
-[Artwork and preview notes](production/ART.md) · [Verification and limits](CHECKS.md)
+[The painted vigil](production/VIGIL.md) · [Artwork and preview notes](production/ART.md) · [Verification and limits](CHECKS.md)

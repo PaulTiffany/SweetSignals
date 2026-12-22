@@ -1,0 +1,320 @@
+{
+  "edition": "Starlight",
+  "feature": {
+    "file": "The Keeper of Sweet Street - Starlight.mp4",
+    "bytes": 4392261125,
+    "sha256": "f577f55694f223a2ba9fe9891d6830b64f222edcd4b60fe89f5770b9ef3f31f2",
+    "frames": 74560,
+    "fps": "50/1",
+    "pixels": [
+      1920,
+      960
+    ],
+    "picture": "h264",
+    "color": "bt709",
+    "audio": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "compressed_audio_sha256": "025e85382b17712a9639e10dfb2dbfe224e2598ba1e73212ed5b671a49ca42b9"
+  },
+  "chapters": [
+    {
+      "name": "The Night Watch",
+      "start_frame": 0,
+      "end_exclusive": 980
+    },
+    {
+      "name": "One Eleven Sweet Street",
+      "start_frame": 980,
+      "end_exclusive": 9546
+    },
+    {
+      "name": "A Billion Miles from a Hug",
+      "start_frame": 9546,
+      "end_exclusive": 25044
+    },
+    {
+      "name": "Sugar to the Power of Sugar (Round Dance)",
+      "start_frame": 25044,
+      "end_exclusive": 30216
+    },
+    {
+      "name": "The Crystal Ball",
+      "start_frame": 30216,
+      "end_exclusive": 42562
+    },
+    {
+      "name": "O Holy Night (Liquid Starlight)",
+      "start_frame": 42562,
+      "end_exclusive": 56246
+    },
+    {
+      "name": "An Infinite Afternoon",
+      "start_frame": 56246,
+      "end_exclusive": 67360
+    },
+    {
+      "name": "Once Around the Island",
+      "start_frame": 67360,
+      "end_exclusive": 74560
+    }
+  ],
+  "master_sha256": [
+    "553264648f63b31cbcb8c49527e2d37b2c81fceb1012c1e700898fe369a63cd1",
+    "0c9e6098b934942f2df69fc15fcaac9e7d691908d2aff112539eb3ee986fd1c3",
+    "b770a1a61571d82248d0cc6bb52f155c2357e9902628e84ed38cab3203942623",
+    "2224c25f8ddd68b6de0e90d59f240ed8985014b34c35ef12e739ccd1e05a468f",
+    "7831a4a290661db404fb135949424f44f6db67dab4580fba0ad1fd729bac46e5",
+    "da10299b64a82e42e3fc11717204637a9d87b75ecd7202f1dee175865a765477"
+  ],
+  "painted_section": [
+    42500,
+    56300
+  ],
+  "frame_convention": "Zero-based at 50 fps, end excluded. The splice includes both handles.",
+  "ClaudeAnimationBase": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+  "packet_comparison": {
+    "originalFramesRetained": 60760,
+    "paintedSection": [
+      42500,
+      56300
+    ],
+    "audioPacketSHA256": "025e85382b17712a9639e10dfb2dbfe224e2598ba1e73212ed5b671a49ca42b9",
+    "unchangedPicturePacketSHA256": "b1d35caebd7f9d81d77de82a16bc4e50f5041b70c1203cb523294aa86c6df1fd",
+    "paintedReels": [
+      [
+        "v00.mp4",
+        42500,
+        43100,
+        "f2767eddb0a12ead5ab13e5c331a4fc5fdcdf271d7d69cd344470f4e3e48dcd2"
+      ],
+      [
+        "v01.mp4",
+        43100,
+        43700,
+        "b6f75488469e47c11dda608c0d2d02ba6fd95e98d520b16b09107adae0ddc4f1"
+      ],
+      [
+        "v02.mp4",
+        43700,
+        44300,
+        "8576816b3ae0172329156cc1388a0e0f22bf455dab4d5e187d31e051528d9315"
+      ],
+      [
+        "v03.mp4",
+        44300,
+        44900,
+        "f1485c1e1ab8ce2ede2df5525d3f119368542a09096fad297c40231a0f5e4113"
+      ],
+      [
+        "v04.mp4",
+        44900,
+        45500,
+        "71bf1b5726e10634661648e5204c4054136053f52522d989ad69c237df93176f"
+      ],
+      [
+        "v05.mp4",
+        45500,
+        46100,
+        "fcd96bc26d1bb19e54f1445f5f4ead387174c0e31c14859500510283051d3cc7"
+      ],
+      [
+        "v06.mp4",
+        46100,
+        46700,
+        "a6be6640c20353143745818d9583ac7463c8d7c89234bc43c10cb81ad830a5cd"
+      ],
+      [
+        "v07.mp4",
+        46700,
+        47300,
+        "763fb66693e43664eab5b99f2b23735b90b85aa02e9014b77f5285687744433f"
+      ],
+      [
+        "v08.mp4",
+        47300,
+        47900,
+        "a81dd9da03c60a39fd19d7a43d8a8d504d95ee59053c3262a1245dbf6bc301ac"
+      ],
+      [
+        "v09.mp4",
+        47900,
+        48500,
+        "82542be688b175428db1b19059958e4a01ccf4dcfbf730463f118d70ab4f9ce3"
+      ],
+      [
+        "v10.mp4",
+        48500,
+        49100,
+        "01b48226ee3058b552d4a20e9375b4585aea6b6b898cae212eecf486553cd3d5"
+      ],
+      [
+        "v11.mp4",
+        49100,
+        49700,
+        "dcc19ae2597fbba38a29f54f4886019f3abf8ecf172b5de5125bca50cbca1c5b"
+      ],
+      [
+        "v12.mp4",
+        49700,
+        50300,
+        "7ec68b93a41ed60abead9954cd9ac842c16dc148e0f36e29eadcb4819f7e5d9a"
+      ],
+      [
+        "v13.mp4",
+        50300,
+        50900,
+        "32579d7c622f5d4135d247ac4aa36ef0a3e7af167ee788a4aa6291fb45b6ffb6"
+      ],
+      [
+        "v14.mp4",
+        50900,
+        51500,
+        "4bc08597edb4b995097248b8d132c1c7a41617a8bf00fd9d56b0d0bfbd3630e6"
+      ],
+      [
+        "v15.mp4",
+        51500,
+        52100,
+        "0e02cd660a484e27f76ec9cf4f1ecd5c757f863592dc61cbdb0c03ad7b97db86"
+      ],
+      [
+        "v16.mp4",
+        52100,
+        52700,
+        "54b6c5fbaf40f1f8367943b2da4bcfaf68886769d8d2a7fe0d2d2b5cbd1f1168"
+      ],
+      [
+        "v17.mp4",
+        52700,
+        53300,
+        "02ecd8e704e1302b9f96d22564589fd49ada091a9173a7040663de1a8f322f6d"
+      ],
+      [
+        "v18.mp4",
+        53300,
+        53900,
+        "4223fd3067646670d59f63780a1c3977238a9e13d057c08914fe8eb6c74ca205"
+      ],
+      [
+        "v19.mp4",
+        53900,
+        54500,
+        "aa929345790f935c16335779ec4c30ff3b905952cf3248e115cf3bf2c64c5803"
+      ],
+      [
+        "v20.mp4",
+        54500,
+        55100,
+        "7c9fb5fb6e0cf14bf9e2734e2c20fa332efb9c507a1e03b291c437032d91d27f"
+      ],
+      [
+        "v21.mp4",
+        55100,
+        55700,
+        "54d7d84cd214629a8dff4b18e54d010567ed568a2295a3e782d04f1c34e58119"
+      ],
+      [
+        "v22.mp4",
+        55700,
+        56300,
+        "b217694ebb49c937d7479c7bfd0743dfaf29b9228db5f502250c52caf97006ac"
+      ]
+    ]
+  },
+  "screening": {
+    "decoded": 74560,
+    "ptsMaxErrorSeconds": 0.0,
+    "one_frame_jumps": [],
+    "black_start_and_count": [
+      [
+        0,
+        10
+      ],
+      [
+        74547,
+        13
+      ]
+    ],
+    "worstBlockCorrelation": 0.9989527334254665,
+    "blockSeconds": 828.32,
+    "samplesPerChannel": 71577600,
+    "peak": 0.7728097438812256,
+    "overs": 0,
+    "chapters": [
+      {
+        "chapter": "The Night Watch",
+        "correlation": 0.9999798409408935,
+        "levelDeltaDB": -0.006663484900709437
+      },
+      {
+        "chapter": "One Eleven Sweet Street",
+        "correlation": 0.9998131304310266,
+        "levelDeltaDB": -0.016879449488643734
+      },
+      {
+        "chapter": "A Billion Miles from a Hug",
+        "correlation": 0.9999435151929201,
+        "levelDeltaDB": -0.00922828036898705
+      },
+      {
+        "chapter": "Sugar to the Power of Sugar (Round Dance)",
+        "correlation": 0.9999840590896963,
+        "levelDeltaDB": -0.003977365570007864
+      },
+      {
+        "chapter": "The Crystal Ball",
+        "correlation": 0.9995753186273925,
+        "levelDeltaDB": -0.02745869248404237
+      },
+      {
+        "chapter": "O Holy Night (Liquid Starlight)",
+        "correlation": 0.9998112737719055,
+        "levelDeltaDB": -0.014541818729651582
+      },
+      {
+        "chapter": "An Infinite Afternoon",
+        "correlation": 0.9999162194460292,
+        "levelDeltaDB": -0.009256965538289636
+      },
+      {
+        "chapter": "Once Around the Island",
+        "correlation": 0.9999550494216378,
+        "levelDeltaDB": -0.00822309522259562
+      }
+    ]
+  },
+  "cover_sha256": "ea8d032f3f514f6f448eec1939470a4e9153534c6caea61014cdd33f6cee6f0c",
+  "selected_local_files": {
+    "starlight/print.py": "1c32157a0fbf626b656d095c9699eb3b2572ffc7c372a9bee5a60b46127dbe3e",
+    "starlight/shoot.py": "010cd50dbaa2a6e5fc16dafb11f760e0a928f63087afc2ccbf2ecc8c0e478d5d",
+    "starlight/edition.py": "3e445437ac7f77f7e533df44bef8665d76808a07a61d68a7317baa46b11ebc37",
+    "starlight/texture.glsl": "988f0fa3b50291433fc1796063535416983375f58fb00d44aa269687adef5708",
+    "starlight/finish.glsl": "eb5474f2e2e96035a2d8a7294a00b8c42236fd3304bb6120778b2214a111cab5",
+    "starlight/rock.glsl": "da9ac779c5f94bdb21e699111ced7c60d22f54142ce9154440e395b18a595513",
+    "starlight/musicbox.py": "917cff4e7cd903ed76daa5f45d5096b8eda1d400a184d818cabd5fe2d1c42e47",
+    "starlight/chimes.cjs": "bbad56e326de45af4c5e67d9973a6d949b354b414e23867f80571439ea3b4a17",
+    "starlight/homecoming.py": "1d20b1c5fff0c6d57b1a56902eb3347f45f9179e2670f0ecef0f8550f1bafd12",
+    "starlight/cover.py": "8faccff61eab752e691e079f216bbe72209d0191ac161366b1c338f88b30b365",
+    "starlight/check.py": "8e524231b4ab3bf2d48d4b6e2afd45f6a88c4bde8e51915d9b0e7e7b03bdebb7",
+    "starlight/finish.py": "287c49fe43d9fc3df813801c84792ec8ce14da1dbf749c1b75bdde5c51c8ed8d",
+    "starlight/reels.json": "57831156524d6ea3104be08c2dc90e70a65b84f65e7133ea4e40ee5dad28844f",
+    "starlight/screening.json": "08157e32b9756370f36bc21c964d488748d78cb0482121b568d72b29a43ab857",
+    "starlight/vigil/pulse.py": "f62090bbe6d850e7ce37e7839826707d88f251ce9a27de51b3ed0275395a8e50",
+    "starlight/vigil/paint.cjs": "317c88c7dde395dfb1892616bf1da1bf4d763c4f7cd240bad2b89d531f74fda1",
+    "starlight/vigil/paper.js": "ce1927d81e2de6f9ec3418ba068dd377d3b3e7ce3cd77530f2a1e41957e20d6a",
+    "starlight/vigil/drawing.js": "1a4b0efe3c318bc4a6f5aae907672008335534d1b98a282ab76b551363dca73f",
+    "starlight/vigil/night.js": "da1b6152fee494101a5e7e36a4fadc047e803476fe328ae8c01c537720ba1508",
+    "starlight/vigil/expose.js": "dd5185bc2269429283afca645cfe4f25e7419a435c650ad794a446f39ab49024",
+    "starlight/vigil/package-lock.json": "44632f58aa7ee76fadd53ade12c0431731501dbe1c0c17e2767521a86a0c59bf",
+    "starlight/vigil/render.py": "5450a3af897dd961676bcf994d2f2e5314b24e5aac051277bc4de3ebf5e0499b",
+    "starlight/vigil/bind.py": "3ddc90d976b1ab18726a00394c16ee07a1f698e4fd45556cd179c7fcea2d47f8",
+    "starlight/vigil/binding.json": "a5ca8d897d678d7ce8ef620656b1fa04cccd495094e8a03eeba718b276dc564f",
+    "starlight/vigil/gallery.py": "8438a9862b7c1b1dac9ac3b47a15c01360f68055f5800a0d5373cbddf03c1231"
+  },
+  "public_files": {
+    "starlight-cues.csv": "996bfaaf4383dc311cc39abfec167fbebda7993fe327b349ae3a17dad97b2731",
+    "art/bethlehem.webp": "6632bfafc73fefd1971a4d5673026a4562c5603bce91d4d3f05ae065478b9ef4",
+    "art/vigil.webp": "60359f83c228c9427d2e42d1fd696689f05e39c0d40a06701e7f479d2028c6de"
+  }
+}
