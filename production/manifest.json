@@ -1,0 +1,151 @@
+{
+  "edition": "Aurora",
+  "feature": {
+    "file": "The Keeper of Sweet Street - Aurora.mp4",
+    "bytes": 2786147879,
+    "sha256": "c493e006e860be02b0659e09d1d0c4d4fbb0155b9727cc908cfd343ae33745cb",
+    "frames": 33680,
+    "fps": "25/1",
+    "pixels": [
+      1920,
+      960
+    ],
+    "picture": "h264",
+    "audio": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "compressed_audio_sha256": "2d209ecd187acc192f1441872d1da2f38e700b04ca3565941d30c50ed3c99895"
+  },
+  "previous": {
+    "file": "The Sugar Singularity - The Keeper of Sweet Street.mp4",
+    "bytes": 2585543715,
+    "sha256": "e51da4e5e0ae5e5d62a51df68a817de482349a23f57ace930a331b9bec015954",
+    "frames": 33680,
+    "fps": "25/1",
+    "pixels": [
+      1920,
+      960
+    ],
+    "picture": "h264",
+    "audio": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "compressed_audio_sha256": "2d209ecd187acc192f1441872d1da2f38e700b04ca3565941d30c50ed3c99895"
+  },
+  "duet": {
+    "file": "A Billion Miles from a Hug - Aurora.mp4",
+    "bytes": 186955138,
+    "sha256": "6b8582385f7de5c5086ff2f87598c403bd1fd9b3c854a4e59885d72a01a055bd",
+    "frames": 7479,
+    "fps": "25/1",
+    "pixels": [
+      1280,
+      640
+    ],
+    "picture": "h264",
+    "audio": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "compressed_audio_sha256": "5af36115e5dfd86d21c04399b6cb6a13fdf4522a42e2c8854a77a162a84f69dd"
+  },
+  "chapters": [
+    {
+      "name": "The Night Watch",
+      "start_frame": 0,
+      "end_exclusive": 490
+    },
+    {
+      "name": "One Eleven Sweet Street",
+      "start_frame": 490,
+      "end_exclusive": 4773
+    },
+    {
+      "name": "A Billion Miles from a Hug",
+      "start_frame": 4773,
+      "end_exclusive": 12522
+    },
+    {
+      "name": "Sugar to the Power of Sugar (Round Dance)",
+      "start_frame": 12522,
+      "end_exclusive": 15108
+    },
+    {
+      "name": "The Crystal Ball",
+      "start_frame": 15108,
+      "end_exclusive": 21281
+    },
+    {
+      "name": "O Holy Night (Liquid Starlight)",
+      "start_frame": 21281,
+      "end_exclusive": 28123
+    },
+    {
+      "name": "An Infinite Afternoon",
+      "start_frame": 28123,
+      "end_exclusive": 33680
+    }
+  ],
+  "masters": [
+    {
+      "movement": 1,
+      "file": "One Eleven Sweet Street.mp3",
+      "sha256": "553264648f63b31cbcb8c49527e2d37b2c81fceb1012c1e700898fe369a63cd1",
+      "bytes": 4097711,
+      "duration_s": 171.32
+    },
+    {
+      "movement": 2,
+      "file": "A Billion Miles from a Hug (Chorus Voice).mp3",
+      "sha256": "0c9e6098b934942f2df69fc15fcaac9e7d691908d2aff112539eb3ee986fd1c3",
+      "bytes": 7254262,
+      "duration_s": 299.16
+    },
+    {
+      "movement": 3,
+      "file": "Sugar to the Power of Sugar (Round Dance).mp3",
+      "sha256": "b770a1a61571d82248d0cc6bb52f155c2357e9902628e84ed38cab3203942623",
+      "bytes": 2305523,
+      "duration_s": 103.44
+    },
+    {
+      "movement": 4,
+      "file": "The Crystal Ball.mp3",
+      "sha256": "2224c25f8ddd68b6de0e90d59f240ed8985014b34c35ef12e739ccd1e05a468f",
+      "bytes": 5791661,
+      "duration_s": 239.8
+    },
+    {
+      "movement": 5,
+      "file": "O Holy Night (Liquid Starlight).mp3",
+      "sha256": "7831a4a290661db404fb135949424f44f6db67dab4580fba0ad1fd729bac46e5",
+      "bytes": 6241911,
+      "duration_s": 270.0
+    },
+    {
+      "movement": 6,
+      "file": "An Infinite Afternoon.mp3",
+      "sha256": "da10299b64a82e42e3fc11717204637a9d87b75ecd7202f1dee175865a765477",
+      "bytes": 5137232,
+      "duration_s": 211.96
+    }
+  ],
+  "selected_local_files": {
+    "aurora/soloist.py": "f460a62d88158475398797ce5192d5a17b69f124454f5ee59643420df2e50503",
+    "aurora/duet.py": "7248a88a792b5ca2fe6a7c67fdbce5de03913bd4ad6deabc875ef708347950ca",
+    "aurora/layers.py": "20e1638f7f1f7a3f05b94aedf1573f9d4490adb416dc14cc7ad44c2c3e020c98",
+    "aurora/winter.glsl": "1710c984f866d39efe00f74465b796beb4121f30eaea71359cfaa5805d601839",
+    "aurora/satin.glsl": "68cee10148abd25c069e2a57979a39509db7cd8dd6fef611f5d303e3afbf91b6",
+    "aurora/printfilm.py": "d7f263d1e1edf1302f5c81d3a8c3360a3ed8135b26a47c9f60886e5475ab2aa6",
+    "aurora/make.py": "ccd295286a300fe95ea4b4920f7cc7437bbbd4726d86b5f585a2512ac3713805",
+    "aurora/finish_print.py": "4e4e3a0484ec401c074ae6e83e1b74c36f8dae79afd80826af283bc3d1a2986e",
+    "aurora/reels.py": "91bd03d7b1238512982bdbc544b43d40907ae3b1f17e27f793fbaed5aa3dbebf",
+    "musical/tracks.py": "8aa86b52ca923ee00ba3d980491762a4b83ac492c5c9a1d070caf1c3ec1b132a",
+    "opus/sheet.py": "e49b95c89a15519092cea65ff8c4e8d8b1af77de9dc696eb3a5d1f138fad5535",
+    "opus/sound.py": "a102a09731b45868128b39ef94808db429d298fd1f2a2d2a4aa51d88ee8b0aa0",
+    "opus/finish.py": "bf0c66cb9cf58cd3d9b40665ba08fcae5c463323e2d02611e6b36cfba5152813",
+    "aurora/check.json": "cd7186a5b3f56e4325b11259fc380963caf66d6a5ac53579a4af2b990a1169b7",
+    "aurora/reels.json": "6284cc91050abb57efd0a7615fc6f961c5d77cac161b9fa2c83bbd24e4ed0707"
+  },
+  "signal_sha256": "fa907acfdacfcff007168ba9aecd6c380c0fc531ee2a871dc021af498240b232",
+  "timing_sha256": "2f6f5676b3d610cff91aed25b140fb376946bc55d24c5e9004b7278d030025cf"
+}

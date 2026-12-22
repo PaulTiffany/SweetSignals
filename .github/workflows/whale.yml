@@ -1,0 +1,31 @@
+name: Replay the whale timing study
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          submodules: true
+      - name: Install pinned numerical library
+        run: |
+          python3.12 -m venv "$RUNNER_TEMP/ss"
+          "$RUNNER_TEMP/ss/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes --no-deps -r requirements.txt
+      - name: Check source and replay
+        run: "$RUNNER_TEMP/ss/bin/python whale.py"
+      - name: Verify evidence
+        run: |
+          cd run/evidence
+          sha256sum -c SHA256SUMS
+      - name: Save timing evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: whale-timing-evidence
+          path: run/evidence/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,6 @@
+{
+  "fit": "synthetic recovery, no train-test overlap, disjoint control, direct held-out loss and training grid on both primary outcomes",
+  "input": "gitlink, origin, commit, CSV tree and SHA-256, schema and selection",
+  "prior": "both original outcomes within 1e-10",
+  "replay": "first calculation"
+}
