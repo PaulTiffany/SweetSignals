@@ -1,0 +1,3 @@
+[submodule "sources/dominica"]
+	path = sources/dominica
+	url = https://github.com/pratyushasharma/sw-combinatoriality.git

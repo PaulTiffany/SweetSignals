@@ -1,0 +1,81 @@
+name: First Phone Science experiment
+
+on:
+  workflow_dispatch:
+    inputs:
+      distances:
+        description: "Optional: your own 4–20 distances in cm, comma-separated; blank uses Galileo's data"
+        type: string
+        required: false
+        default: ""
+      interval:
+        description: "Seconds between readings, 0.001–10 (ignored for Galileo's data)"
+        type: string
+        required: false
+        default: "0.25"
+
+permissions:
+  contents: read
+
+jobs:
+  first-experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out experiment
+        id: checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check the analysis code
+        id: checks
+        run: python3 docs/examples/first-experiment/test_experiment.py
+      - name: Analyze recorded distances
+        id: analysis
+        env:
+          HOME_DISTANCES: ${{ inputs.distances }}
+          HOME_INTERVAL: ${{ inputs.interval }}
+        run: python3 docs/examples/first-experiment/experiment.py
+      - name: Record failure if no receipt was written
+        if: failure()
+        env:
+          CHECKOUT_OUTCOME: ${{ steps.checkout.outcome }}
+          CHECKS_OUTCOME: ${{ steps.checks.outcome }}
+          ANALYSIS_OUTCOME: ${{ steps.analysis.outcome }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import platform
+          from pathlib import Path
+          out = Path("run/evidence")
+          if (out / "receipt.json").exists():
+              raise SystemExit(0)
+          out.mkdir(parents=True, exist_ok=True)
+          (out / "results.json").unlink(missing_ok=True)
+          stages = {name: os.environ.get(key, "unknown") for name, key in [
+              ("checkout", "CHECKOUT_OUTCOME"), ("checks", "CHECKS_OUTCOME"),
+              ("analysis", "ANALYSIS_OUTCOME")]}
+          receipt = {"commit": os.environ.get("GITHUB_SHA"),
+                     "run": os.environ.get("GITHUB_RUN_ID"),
+                     "python": platform.python_version(),
+                     "stages": stages, "disposition": "invalid/not executed",
+                     "diagnostic": "No analysis receipt was produced. Check the failed workflow step."}
+          summary = "# The test did not finish\n\nNo science result was produced. Check the failed step in the run log.\n"
+          (out / "receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          (out / "summary.md").write_text(summary)
+          (out / "SHA256SUMS").write_text("".join(
+              f"{hashlib.sha256((out / name).read_bytes()).hexdigest()}  {name}\n"
+              for name in ("receipt.json", "summary.md")))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(summary)
+          PY
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: first-experiment-evidence
+          path: run/evidence/
+          if-no-files-found: error
+          retention-days: 14
