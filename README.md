@@ -1,49 +1,43 @@
-﻿# Sweet Signals
-### A small experiment in keeping time across two very different media
+# Sweet Signals
 
-[Open the pocket laboratory](bench.html) · [Whale plan](experiments/design.md) · [Candy follow-up](experiments/extension.md) · [Results and review](results/README.md)
+**A Christmas film, fifteen measured clicks and a dessert for two.**
 
-The butterfly in *The Keeper of Sweet Street* has five lights on each wing. Their spacing comes from a documented exchange between sperm whales. Could a piece of sugar carry that timing into a cup of water? Would we recognize the sequence if one side of the sweet dissolved faster than the other?
+In *The Keeper of Sweet Street*, Celeste the butterfly answers a star. On her wings, ten little windows carry a rhythm from an actual sperm whale exchange. Follow the same exchange into the editing room, through a statistical test, or onto a Christmas plate.
 
-Open **bench.html** in a browser after downloading it. The page includes a visual playback of fifteen measured clicks, a virtual dissolution experiment and a tool for entering breakthrough times measured in video. The data and calculations stay on the device. No sign-in, recording, transmitter or network service is needed. The two plan links in the page require the adjacent prototype folder.
+![The three five-click codas plotted in time, with mirrored positions on apple, grape and apple butterflies](production/lanterns.svg)
 
-## What we found
+[Print the recipe and full-size patterns](output/pdf/Fifteen-Lanterns.pdf) · [Build the press](workshop/README.md#workshop--a-cold-press-for-optical-experiments) · [Read the whale results](results/SS-03/README.md) · [Replay the study](REPLAY.md)
 
-1. **Whale communication.** We tested whether the most recent partner's coda helps predict a returning caller's next five clicks. The held-out improvement in internal rhythm was small and uncertain. Total duration prediction got slightly worse. A local timing comparison suggests a useful follow-up, with important sources of bias.
-2. **Confectionery engineering.** We designed a butterfly-shaped coupon with thin webs meant to open in a specific rhythm. A mirrored pair has a useful mathematical property. In a linear rate gradient, the harmonic mean of its two times cancels the gradient exactly in the ideal model. Simulations with thickness errors and rate noise still showed an advantage over two same-side replicates. Four extra reference wells helped correct curvature but cost precision in straight flow.
-3. **Evidence status.** This is exploratory data analysis, a derivation and a simulated design. No message has been translated and no animal has been contacted. The two solids have been checked computationally. No edible product has been fabricated, tested for consumption, or shown to release flavors on cue.
+## What does the next whale do?
 
-| Solid at nominal scale | Reference drawing | Three-dimensional geometry |
-|---|---|---|
-| 10 windows | [Plan](prototype/Plan.svg) | [STL](prototype/Butterfly-window-mm.stl) |
-| 14 windows | [Plan](prototype/References.svg) | [STL](prototype/Butterfly-references-mm.stl) |
+When A calls, B calls, and A returns, is the last rhythm easier to predict if we know B's timing? We used the [public dialogue table from Sharma and colleagues](https://doi.org/10.1038/s41467-024-47221-8), pinned as a [Git submodule](sources/dominica). It contains 3,840 codas. A coda is a group of clicks.
 
-These are positive shapes measured in millimeters. STL itself does not specify units. Check the 78 mm span on import. The solids are research models for studying openings with transmitted light. They are not food-contact tooling. The two-dimensional plans have a 20 mm scale bar.
+In 489 eligible sequences, adding B to a model with A and an average rhythm reduced error by **0.077 percentage points** of the call span. The uncertainty includes zero. In the 398 cases with an older comparison call, the older call did slightly better than B. The available timing evidence gives us no clear reason to privilege the immediate neighbor. We have not translated the calls.
 
-## How to try a physical measurement later
+- [Plan and controls](experiments/SS-03.md) · [Results, uncertainty and limits](results/SS-03/README.md) · [First failed check](results/SS-03/preflight/repair.md)
+- [Original timing and dissolution studies](results/README.md) · [Earlier software and source notes](EARLY-STUDY.md)
+- [Research plans](experiments/README.md) · [Manual replay on GitHub](https://github.com/PaulTiffany/SweetSignals/actions/workflows/whale.yml)
 
-Start with the [bench protocol](experiments/bench.md). Use the controls to rehearse measurement from the middle of the butterfly outward. Enter both rows of times, keeping the original positions even if some wells open out of order. The four reference times are optional. Model simulations and observations must remain separate.
+## Fifteen Lanterns
 
-## Replay
+**At the table** make six small butterflies for two people. Cut the actual within-call positions into a fondant veil over a translucent fruit gel. Apple speaks first, red grape answers and apple returns. The [kitchen guide](workshop/README.md) gives weights, tools, checks and troubleshooting. This is a development recipe awaiting its first kitchen trial. The positions encode timing visually.
 
-Tested with Python 3.13.4 and NumPy 2.1.3 on Windows. No proprietary scientific packages. Node is optional for the interface test. The listing below runs inside this repository. The first command needs internet access only if the pinned input is missing. The compact input cache on the production machine is excluded from Git and the source archive.
+**At the bench** press matching recesses into opposite sides of a sugar sheet. Their remaining thicknesses encode five target times. In an ideal linear gradient the harmonic mean cancels the gradient. Simulations show how curvature can break the method. [Three paired tools](workshop/plates/) let a builder compare the original design, a four-reference correction and a constant-thickness control. Each STL is one plate. Make two matching copies. Keep printed tools and test samples separate from food for serving.
 
-~~~sh
-python run.py
-python coupon.py
-python calibrate.py
-python bench.py
-python audit.py
-node check.cjs
-~~~
+- [Prepare the bath and pilot](workshop/README.md) · [Score a phone video locally](workshop/VIDEO.md) · [Blank trial sheet](workshop/roster.csv)
+- [Synthetic video test](workshop/fixture.json) · [Geometry checks](workshop/plates/geometry.json) · [Model assumptions](experiments/design.md)
+- [Download the single-file offline lab](https://raw.githubusercontent.com/PaulTiffany/SweetSignals/main/bench.html). Save as bench.html and open locally. It plays the measured sequence visually, simulates the windows and accepts observed times. Keep the prototype folder next to it for the two plan links.
 
-Run a new trial in a copy to keep these saved receipts. Manually supplying the same CSV as inputs/sperm-whale-dialogues.csv is equivalent. Its bytes, including line endings, must match the checksum in the plan. The acquisition step stops on a mismatch. The code never downloads or executes external programs. Timing, revision and platform fields in receipts change across runs. Compare numerical results within floating-point precision. The rendered STL and web files are included so viewing needs no Python setup. The diagrams, ledger and inputs must travel with their source attributions.
+The press has been checked digitally. The video software has been tested with known synthetic times. **No press has been fabricated, no dessert tasted and no real dissolution measurements collected by this project yet.** There is no demonstrated timed flavor release.
 
-## Sources
+## The production record
 
-- The research format follows [Phone Science v0.4](https://github.com/PaulTiffany/PhoneScience/blob/main/docs/PHONE_SCIENCE.md). We used the experiments and results structure locally, with before-run Git commits, verified inputs and reproducible receipts. This is an independent implementation. No hosted workflow was run.
-- Sharma and colleagues, [Contextual and combinatorial structure in sperm whale vocalisations](https://pmc.ncbi.nlm.nih.gov/articles/PMC11076547/) and their [pinned public dialogue table](https://github.com/pratyushasharma/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv), from work with the Dominica Sperm Whale Project and Project CETI. Our analysis concerns temporal prediction. The original paper addresses related but different questions about modulation and matching. Upstream authors retain their rights. The source CSV is fetched separately.
-- [The phonology of sperm whale coda vowels](https://pubmed.ncbi.nlm.nih.gov/41980735/) motivates considering acoustic features beyond timing in future work. This study uses only inter-click timings and labels. Spectral properties cannot be inferred from these columns.
-- Windisch and colleagues, [Sticky physics of joy](https://doi.org/10.1088/0031-9120/48/2/221), for the idealized surface-loss model. Huang, Moore and Ristroph, [Shape dynamics and scaling laws for a body dissolving in fluid flow](https://math.nyu.edu/~jinzi/documents/jfm2015.pdf), for evidence that real dissolution depends on transport and changing geometry. Our simulated rates and tolerances are hypothetical engineering scenarios, not fitted values from these papers.
+[Trace each light to its frame](production/README.md) · [Cue sheet](production/cues.csv) · [Film and source signatures](production/manifest.json)
 
-Prepared locally for the Sugar Singularity team. AI-assisted design, implementation and numerical checks by Astra, 21 December 2026. No independent review or public release.
+The Aurora print stretches a selected exchange by 4.86 for the eye. All 15 target times are recoverable from the shared numerical record. The film, private production assets and sound recordings stay with the filmmakers.
+
+## Making the work checkable
+
+This repository adopts [Phone Science v0.4](https://github.com/PaulTiffany/PhoneScience/tree/e134aa1fafe20dcd31f03910867dcf878af5cdff) in an existing Git project. Its [method](docs/PHONE_SCIENCE.md), [test plan](docs/templates/EXPERIMENT.md), [result template](docs/templates/RECEIPT.md), [guides](docs/README.md), agent instructions and separate Galileo lesson are preserved under the [upstream MIT notice](LICENSE). Upstream data, music and other materials retain their respective rights. No external repository is modified by the replay.
+
+Astra developed the animation, software, prototype designs and exploratory analyses with AI assistance for the Sugar Singularity team. The field observations belong to the original researchers. [Verification and limits](CHECKS.md) distinguish clean replays from new evidence.

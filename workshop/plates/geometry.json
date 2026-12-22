@@ -1,0 +1,23 @@
+{
+  "constant": {
+    "checks": "directed edge pairs, positive volume, XY span, flipped-X paired gaps and centers",
+    "min_nominal_gap_mm": 2.0,
+    "sha256": "98c80eb1e873696efd8400317fb898dc1831bab5cdeff50b0c0d98d69176043f",
+    "triangles": 111832,
+    "volume_mm3": 26735.8359
+  },
+  "references": {
+    "checks": "directed edge pairs, positive volume, XY span, flipped-X paired gaps and centers",
+    "min_nominal_gap_mm": 0.6,
+    "sha256": "1453a4a7608c482b2fe1153e90b998693e231925012b2b0cbbfccbddde1cc79f",
+    "triangles": 111832,
+    "volume_mm3": 26803.6364
+  },
+  "window": {
+    "checks": "directed edge pairs, positive volume, XY span, flipped-X paired gaps and centers",
+    "min_nominal_gap_mm": 0.6,
+    "sha256": "9577a07940fd11465e26249cc110c1fd814ffb60ee8556cacc5edb4bc5c031f8",
+    "triangles": 111832,
+    "volume_mm3": 26758.902
+  }
+}

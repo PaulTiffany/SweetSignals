@@ -1,0 +1,44 @@
+<!doctype html><html lang=en><meta charset=utf-8>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Mark the windows · Sweet Signals</title>
+<style>
+body{background:#0a252d;color:#fff7df;font:17px/1.5 system-ui;margin:3vw auto;padding:0 14px;max-width:960px}
+h1{font:36px Georgia;margin:0}strong{color:#92ead3}button,input{font:inherit;border:0;border-radius:6px;padding:6px;margin:5px 3px}
+input{width:7em}button{background:#ffc367;color:#11272b;cursor:pointer}button:disabled{opacity:.4}
+canvas{width:100%;cursor:crosshair;margin:8px 0;border-radius:4px}p{margin:7px 0}small{color:#9ec5c5}
+</style>
+<h1>Mark the windows</h1>
+<p>Work from the body out on each side. L and R refer to the labeled wings of the specimen. Mark the blocked tab and clear bath last. Zoom in for small targets. The stored camera orientation is used.</p>
+<div id="panel"><strong id=status aria-live=polite></strong> <button id=undo>Undo</button></div>
+<canvas id=frame></canvas>
+<label>Full immersion, seconds from first frame <input id=origin required type=number min=0 step=any></label>
+<button id=save disabled>Save points</button>
+<p><small id=info></small></p>
+<script>
+const cfg=/*CONFIG*/null;
+const el=id=>document.getElementById(id), canvas=el('frame'), ctx=canvas.getContext('2d'), src=new Image();
+function refresh(){
+  const k=cfg.points.length;
+  el('status').textContent=k===cfg.keys.length?'Check every center':'Mark '+cfg.keys[k]+'  ('+(k+1)+' of '+cfg.keys.length+')';
+  el('undo').disabled=!k;
+  el('save').disabled=k!==cfg.keys.length||!el('origin').validity.valid;
+  ctx.drawImage(src,0,0);
+  cfg.points.forEach(([x,y],j)=>{ctx.lineWidth=2;ctx.strokeStyle='#ffb624';ctx.strokeRect(x-3,y-3,6,6);
+    ctx.fillStyle='#04181d';ctx.fillRect(x-9,y-22,Math.max(24,cfg.keys[j].length*8),15);
+    ctx.fillStyle='white';ctx.font='bold 13px sans-serif';ctx.fillText(cfg.keys[j],x-8,y-10);});
+}
+if(cfg){
+ [canvas.width,canvas.height]=cfg.size;
+ el('info').textContent='Preview at '+cfg.preview_s.toFixed(4)+' s. This private page contains a frame. Only coordinates and the file digest go into points.json.';
+ src.onload=refresh;
+ src.src='data:image/png;base64,FRAME_DATA';
+ canvas.onclick=e=>{if(cfg.points.length<cfg.keys.length){const r=canvas.getBoundingClientRect();
+ cfg.points.push([Math.floor((e.clientX-r.left)*canvas.width/r.width),Math.floor((e.clientY-r.top)*canvas.height/r.height)]);refresh()}};
+ el('undo').onclick=()=>{cfg.points.pop();refresh()};
+ el('origin').oninput=refresh;
+ el('save').onclick=()=>{cfg.start_s=el('origin').valueAsNumber;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(cfg)],{type:'application/json'}));
+ a.download='points.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+}else el('status').textContent='Use readfilm.py preview to make a private copy with your frame.';
+</script></html>

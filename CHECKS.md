@@ -1,0 +1,11 @@
+# Verification record
+
+21 December 2026 in New York. Checks by the project AI in the production workspace. These checks do not supply independent review.
+
+- **Whale study.** Plan commit bf7cd5b. First execution ae692ae stopped in metadata validation. [Reason and repair](results/SS-03/preflight/repair.md). Calculation 58ea73e consumed 500,380 verified bytes. A fresh recursive clone of the public repository at 9b42167 fetched the upstream submodule without the original input cache. Python 3.13.4 and NumPy 2.1.3 produced the identical results.json SHA-256 **2d093768dce3764804a28e187e2c8eeba9c6ba0b6cc83ec8dc886885ef277b7c**. This reproduces the same observations. It does not add recordings. The optional manual Actions workflow has not been run by the project AI.
+- **Film.** The studio capture read the six master files and three MP4s, hashed the compressed audio stream and regenerated cue times. Public checks can validate the supplied evidence without the private files. [Scope](production/README.md).
+- **Patterns.** All three A4 pages were rendered with Poppler and visually inspected. The 50 mm scale bar is a print check. Print the original file at actual size. Physical printer scaling has not been measured.
+- **Press.** The generator rereads the three binary meshes, checks paired edges and signed volume, and evaluates the gaps at all grid samples and target centers after reflecting one plate. [Geometry report](workshop/plates/geometry.json). No fit, flatness, residue or release tests have been conducted on physical tools.
+- **Measurement.** The FFmpeg fixture uses nonuniform presentation times, a single-frame flash and one missing event. [Recorded output](workshop/fixture.json). The roster reducer separately tests ideal linear gradients, incorrect order, missing trials and nonfinite data. All fixture measurements are artificial and excluded from any physical result. [Interface checks](workshop/VIDEO.md). The desktop browser test is not a phone usability study.
+
+See [replay instructions](REPLAY.md) for version and data verification. A future bench report should retain the original roster, exclusions, section photographs, calibration, uncertainty, clips where permitted and a separate [review record](docs/templates/RECEIPT.md).

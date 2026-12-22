@@ -1,0 +1,17 @@
+{
+  "kind": "generated FFV1 fixture only",
+  "frames": 70,
+  "ffmpeg": "ffmpeg version 8.0-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "timing": "t(i)=(2i+floor(i/3))/40 s with 50 ms origin",
+  "detected": 13,
+  "missing_correctly_flagged": 1,
+  "one_frame_flash_rejected": true,
+  "already_bright_rejected": true,
+  "wrong_clip_rejected": true,
+  "max_error_s": 0.0,
+  "software": {
+    "readfilm.py": "e9475a6eadc28beebfad6420e0ea212e5fed120916b6bc62f01ec0c402f53a8c",
+    "test_film.py": "c95a8cdb84f559ab11ec28e7ecce732234d84752dc3a3bd022c71c8852ee72e5",
+    "mark.html": "1dfe3e6caf12731f03536cdc853a1956644b216b297872c9660569494a2185db"
+  }
+}
