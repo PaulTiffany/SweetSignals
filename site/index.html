@@ -1,0 +1,185 @@
+---
+layout: null
+---
+{% assign repo = "https://github.com/" | append: site.repository %}
+{% assign notes = repo | append: "/blob/main/" %}
+{% assign movie = "https://youtu.be/" | append: site.film %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Sugar Singularity · The Keeper of Sweet Street · Starlight</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="theme-color" content="#0c1024">
+  <meta name="author" content="Paul Carver Tiffany III">
+  <meta property="og:type" content="video.movie">
+  <meta property="og:site_name" content="Sweet Signals">
+  <meta property="og:title" content="The Sugar Singularity · The Keeper of Sweet Street · Starlight">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:url" content="{{ '/' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/poster.jpg' | absolute_url }}">
+  <meta property="og:image:alt" content="Cinnamon and Vanilla hold the little star who keeps the lighthouse. Two whales swim under the aurora.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <link rel="icon" href="assets/star.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/night.webp" as="image">
+  <link rel="stylesheet" href="assets/signal.css">
+  <script src="assets/signal.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to the film</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 32 32"><path d="M16 0Q18 14 31 16Q18 18 16 32Q14 18 1 16Q14 14 16 0Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6Q6 2.5 8 3.5L21 11Q22.7 12 21 13L8 20.5Q6 21.5 6 19.4Z"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-16v12m5-8v4" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></symbol>
+  </svg>
+  <header class="wrap bar">
+    <a class="brand" href="#home"><svg aria-hidden="true"><use href="#star"/></svg>Sweet Signals</a>
+    <nav aria-label="Programme">
+      <a href="#film">Film</a><a href="#whales">Whales</a><a href="#kitchen">Kitchen</a><a href="#duet">Duet</a>
+    </nav>
+    <a class="git" href="{{ repo }}">GitHub <svg aria-hidden="true"><use href="#open"/></svg></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <img class="night" src="assets/night.webp" width="2640" height="1200" alt="Two Sugar Bears hold a little star in a blue hat. Celeste the butterfly hovers above them." fetchpriority="high">
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="eyebrow rule">The Sugar Singularity</p>
+          <h1 id="title">The Keeper of<br><i>Sweet Street</i></h1>
+          <p class="premise">Two bears have built a Christmas table long enough to reach the stars. The one star they invited can’t leave work.</p>
+          <div class="actions">
+            <a class="button" data-watch="0" href="{{ movie }}"><svg aria-hidden="true"><use href="#play"/></svg>Watch the film</a>
+            <span class="duration">24 min 51 sec<br>Starlight edition</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="film" class="wrap film" aria-labelledby="chapters">
+      <div class="head">
+        <h2 id="chapters">The musical</h2>
+        <div class="links caption">English captions
+          <a href="production/captions/starlight.en.srt" download>SRT</a>
+          <a href="production/captions/starlight.en.vtt" download>WebVTT</a>
+        </div>
+      </div>
+      <ol class="reels">
+      {% for chapter in site.data.score.chapters %}
+        <li>
+          <a data-watch="{{ chapter.t }}" href="{{ movie }}?t={{ chapter.t }}">
+            <span class="frame">
+              <img src="assets/stills/{{ chapter.image }}.webp" width="650" height="325" alt="" loading="lazy">
+              <span class="stamp">{{ chapter.stamp }}</span>
+              <svg aria-hidden="true"><use href="#play"/></svg>
+            </span>
+            <span class="chapter">{{ chapter.name }}</span>
+          </a>
+        </li>
+      {% endfor %}
+      </ol>
+      <div class="notes">
+        <p>In <a href="{{ notes }}production/VIGIL.md">O Holy Night</a>, the keeper’s letter unfolds into a painted Bethlehem. Listen for the second time the soul feels its worth.</p>
+        <a class="plain" href="{{ movie }}">Watch on YouTube <svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+    </section>
+
+    <section id="whales" class="ocean">
+      <div class="wrap">
+        <div class="pair">
+          <div>
+            <p class="eyebrow rule">The listening room</p>
+            <h2>Fifteen lights<br><i>off Dominica</i></h2>
+            <p>At <a href="{{ movie }}?t=360" data-watch="360">06:00</a>, watch the space between the whales. Three groups of five clicks pass through it as light. The long pause after the first five comes from the whales, too.</p>
+            <p>Choose the original timing or slow it down to match the film. The pauses come from the whales. We supplied the pitches and imagined the dialogue.</p>
+          </div>
+          <div class="listener">
+            <img src="assets/stills/calls.webp" width="1420" height="710" loading="lazy" alt="The whale calf and an adult exchange lights under a violet sky.">
+            <div id="listening" hidden>
+              <div id="pulse" data-times="{{ site.data.score.clicks | jsonify | escape }}" aria-hidden="true"></div>
+              <div class="listen-controls">
+                <button data-factor="1"><svg aria-hidden="true"><use href="#sound"/></svg>At sea <span>4.78 s</span></button>
+                <button data-factor="4.86"><svg aria-hidden="true"><use href="#sound"/></svg>In the film <span>23.22 s</span></button>
+              </div>
+              <p id="listen-status" role="status">Play either rhythm with sound or follow the lights.</p>
+            </div>
+          </div>
+        </div>
+        <aside class="finding">
+          <h3>Was it a reply?</h3>
+          <div>
+            <p>Among 489 exchanges, we asked whether the middle call helped predict the last one. In the 398 cases where we could substitute an older call from the same partner, the older call did slightly better. We found no clear advantage for the immediate reply.</p>
+            <p class="links"><a href="{{ notes }}results/SS-03/README.md">Read the study</a><a href="{{ notes }}REPLAY.md">Repeat the test</a><a href="production/starlight-cues.csv">Get the timings</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="kitchen" id="kitchen">
+      <div class="wrap">
+        <p class="eyebrow">The kitchen at One Eleven</p>
+        <h2>Fifteen <i>Lanterns</i></h2>
+        <p class="lede">Apple speaks. Red grape answers. Apple comes back a little changed.</p>
+        <img class="plates" src="production/art/lanterns.svg" width="1140" height="409" loading="lazy" alt="Serving illustration of three butterflies on gold-rimmed plates, with paired amber, ruby and amber windows.">
+        <div class="columns">
+          <div>
+            <h3>A dessert for two</h3>
+            <p>The same fifteen clicks become windows in fondant over chilled fruit gel. Compare the apple butterflies. The third window on the last one is 0.56 mm closer to the body.</p>
+            <p class="fine">Development recipe awaiting a kitchen trial. Print the pattern at actual size and check the 50 mm bar.</p>
+            <p class="links"><a href="output/pdf/Fifteen-Lanterns.pdf">Recipe &amp; pattern · PDF</a><a href="{{ notes }}workshop/README.md">Kitchen guide</a></p>
+          </div>
+          <div>
+            <h3>Can sugar keep time?</h3>
+            <p>Try a different experiment. Keep the windows evenly spaced and vary the sugar’s thickness. Can the windows open in water to the rhythm of the whales?</p>
+            <p class="fine">The press has passed digital checks. Physical trials are still open. Keep printed tools and test pieces away from food for serving.</p>
+            <p class="links"><a href="bench.html">Open the lab</a><a href="{{ notes }}workshop/README.md#workshop--a-cold-press-for-optical-experiments">Build the press</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section id="duet" class="wrap duet">
+      <p class="eyebrow">Once Around the Island</p>
+      <h2>Five taps <i>each</i></h2>
+      <p class="lede">Give Cinnamon a rhythm. Pass the screen to someone you love and let them answer for Vanilla. You don’t have to keep the same beat.</p>
+      <div class="box" id="instrument" hidden>
+        <div class="hands">
+          <button id="first">Cinnamon <span>0 of 5</span></button>
+          <button id="second" disabled>Vanilla <span>0 of 5</span></button>
+        </div>
+        <div class="staff" aria-hidden="true">
+          <div class="strand" id="cinnamon"></div>
+          <div class="strand" id="vanilla"></div>
+          <div id="meetings"></div>
+        </div>
+        <p role="status" id="directions">Tap Cinnamon five times. You can also use the space bar.</p>
+        <div class="actions">
+          <button class="button" id="perform" disabled><svg aria-hidden="true"><use href="#play"/></svg><span>Play our duet</span></button>
+          <button class="reset" id="start-over">Start over</button>
+        </div>
+        <p class="fine">Only the timing of your taps is used. It stays in this tab. No microphone.</p>
+      </div>
+      <noscript><p>Use the paper pattern below to play the duet without JavaScript.</p></noscript>
+      <p class="after">Turn one ribbon round and let the two slide past each other. Every pair of holes meets once. Halfway through, your first tap meets their last, and theirs meets yours. <em>Whatever you did in between.</em></p>
+      <p class="links"><a href="production/art/ribbons.svg" download>Print the ribbons</a><a href="{{ notes }}production/ISLAND.md">Read the paper score</a><a href="{{ movie }}?t=1347" data-watch="1347">Watch the coda</a></p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <svg class="seal" aria-hidden="true"><use href="#star"/></svg>
+      <p class="sign">Merry Christmas from One Eleven Sweet Street.</p>
+      <p>© 2026 Paul Carver Tiffany III with Astra, an AI collaborator. Music made with Suno.</p>
+      <p>Whale timing data from <a href="https://doi.org/10.1038/s41467-024-47221-8">Sharma et al.</a>, the Dominica Sperm Whale Project and Project CETI.</p>
+      <p>Original work under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Upstream materials retain their own terms.</p>
+      <p class="links"><a href="{{ notes }}NOTICE.md">Full credits</a><a href="{{ notes }}production/README.md">Film record</a><a href="{{ repo }}">Sweet Signals on GitHub</a><a href="#home">Back to top ↑</a></p>
+    </div>
+  </footer>
+  <dialog id="cinema" aria-labelledby="screen-title" data-film="{{ site.film }}">
+    <div class="head"><strong id="screen-title">The Keeper of Sweet Street</strong><button class="close" aria-label="Close the player" autofocus>×</button></div>
+    <div id="screen"></div>
+    <a class="plain" href="{{ movie }}" id="direct">Open on YouTube <svg aria-hidden="true"><use href="#open"/></svg></a>
+  </dialog>
+</body>
+</html>

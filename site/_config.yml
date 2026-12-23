@@ -1,0 +1,10 @@
+title: Sweet Signals
+url: https://paultiffany.github.io
+baseurl: /SweetSignals
+repository: PaulTiffany/SweetSignals
+film: PmjWF7YV84Y
+description: "A Christmas musical, a real whale rhythm and a dessert for two. Watch The Keeper of Sweet Street, then play five notes with someone you love."
+theme: null
+strict_front_matter: true
+liquid:
+  error_mode: strict

@@ -2,9 +2,15 @@
 
 # One conversation, three clocks
 
-![The red-scarfed calf under the light of Celeste’s wings.](art/celeste.webp)
+[Watch Starlight on YouTube](https://youtu.be/PmjWF7YV84Y) · [Choose a chapter](https://paultiffany.github.io/SweetSignals/#film) · [Hear the fifteen clicks](https://paultiffany.github.io/SweetSignals/#whales)
+
+[![The red-scarfed calf under the light of Celeste’s wings.](art/celeste.webp)](https://youtu.be/PmjWF7YV84Y?t=360)
 
 *The Keeper of Sweet Street* · **Starlight edition** · 24 min 51.2 s · 50 frames per second
+
+English captions · [SRT](captions/starlight.en.srt) · [WebVTT](captions/starlight.en.vtt) · [Timing checks and file signatures](captions/checks.json)
+
+Both caption files follow the 50 fps Starlight master from the opening of the film. The film signature identifies that local master. YouTube encodes its own streaming copies.
 
 [Eight chapters](starlight.json) · [O Holy Night in ink and gold](VIGIL.md) · [Play the last chapter on paper](ISLAND.md)
 

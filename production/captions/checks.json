@@ -1,0 +1,201 @@
+{
+  "film": "The Keeper of Sweet Street - Starlight.mp4",
+  "sha256": "f577f55694f223a2ba9fe9891d6830b64f222edcd4b60fe89f5770b9ef3f31f2",
+  "duration_ms": 1491200,
+  "caption_sha256": {
+    "The Keeper of Sweet Street - Starlight.srt": "9340219cb389b88207ba7284594263c9b785a8272f2d4eb2990f06d0576d525c",
+    "The Keeper of Sweet Street - Starlight.vtt": "5ad614b87b79f61430ffc60f68cfe99052934f35d9c565588bb8fa5d12ac7394"
+  },
+  "cues": 250,
+  "chapter_counts": {
+    "The Night Watch": 3,
+    "One Eleven Sweet Street": 42,
+    "A Billion Miles from a Hug": 45,
+    "Sugar to the Power of Sugar (Round Dance)": 37,
+    "The Crystal Ball": 12,
+    "O Holy Night (Liquid Starlight)": 40,
+    "An Infinite Afternoon": 48,
+    "Once Around the Island": 23
+  },
+  "suno": [
+    {
+      "movement": 1,
+      "tokens": 203,
+      "status": "complete"
+    },
+    {
+      "movement": 2,
+      "tokens": 117,
+      "status": "complete"
+    },
+    {
+      "movement": 3,
+      "tokens": 257,
+      "status": "complete"
+    },
+    {
+      "movement": 4,
+      "tokens": 0,
+      "status": "unavailable"
+    },
+    {
+      "movement": 5,
+      "tokens": 168,
+      "status": "complete"
+    },
+    {
+      "movement": 6,
+      "tokens": 255,
+      "status": "complete"
+    }
+  ],
+  "audio_checks": [
+    {
+      "segment": "1 master",
+      "start_s": 20.6,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "1 master",
+      "start_s": 103.26,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999953
+    },
+    {
+      "segment": "1 master",
+      "start_s": 182.92,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "2 master",
+      "start_s": 191.92,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999997
+    },
+    {
+      "segment": "2 master",
+      "start_s": 338.5,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999984
+    },
+    {
+      "segment": "2 master",
+      "start_s": 482.08,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "reprise of II",
+      "start_s": 1397.56,
+      "length_s": 13,
+      "lag_ms": 0.0,
+      "correlation": 0.99991
+    },
+    {
+      "segment": "three greetings",
+      "start_s": 1452.82,
+      "length_s": 3.5,
+      "lag_ms": 0.0,
+      "correlation": 0.823857
+    },
+    {
+      "segment": "3 master",
+      "start_s": 501.88,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999997
+    },
+    {
+      "segment": "3 master",
+      "start_s": 550.6,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999977
+    },
+    {
+      "segment": "3 master",
+      "start_s": 596.32,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999997
+    },
+    {
+      "segment": "4 master",
+      "start_s": 605.32,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "4 master",
+      "start_s": 722.22,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999837
+    },
+    {
+      "segment": "4 master",
+      "start_s": 836.12,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "5 master",
+      "start_s": 852.24,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999995
+    },
+    {
+      "segment": "5 master",
+      "start_s": 984.24,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999935
+    },
+    {
+      "segment": "5 master",
+      "start_s": 1113.24,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999999
+    },
+    {
+      "segment": "6 master",
+      "start_s": 1125.92,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999993
+    },
+    {
+      "segment": "6 master",
+      "start_s": 1228.9,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999986
+    },
+    {
+      "segment": "6 master",
+      "start_s": 1328.88,
+      "length_s": 5,
+      "lag_ms": 0.0,
+      "correlation": 0.999996
+    },
+    {
+      "segment": "final exchange",
+      "start_s": 1462.42,
+      "length_s": 7,
+      "lag_ms": 0.0,
+      "correlation": 0.880764
+    }
+  ]
+}

@@ -1,11 +1,15 @@
-<h1 align="center"><img src="production/art/sweet-signals.svg" width="100%" alt="Sweet Signals · The Sugar Singularity. A lighthouse shines over two whales. Fifteen lights trace three groups of five across the winter sky."></h1>
+<h1 align="center"><a href="https://paultiffany.github.io/SweetSignals/"><img src="production/art/sweet-signals.svg" width="100%" alt="Sweet Signals · The Sugar Singularity. A lighthouse shines over two whales. Fifteen lights trace three groups of five across the winter sky."></a></h1>
 
 <p align="center"><strong>One whale exchange. A Christmas musical. Dessert for two.</strong></p>
 <p align="center">
+  <strong><a href="https://youtu.be/PmjWF7YV84Y">Watch the film on YouTube</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://paultiffany.github.io/SweetSignals/">Visit Sweet Signals</a></strong>
+</p>
+<p align="center">
+  <a href="https://paultiffany.github.io/SweetSignals/#whales">Hear&nbsp;the&nbsp;rhythm</a> &nbsp;·&nbsp;
+  <a href="https://paultiffany.github.io/SweetSignals/#duet">Play&nbsp;the&nbsp;duet</a> &nbsp;·&nbsp;
   <a href="output/pdf/Fifteen-Lanterns.pdf">Print&nbsp;the&nbsp;recipe</a> &nbsp;·&nbsp;
-  <a href="workshop/README.md#workshop--a-cold-press-for-optical-experiments">Build&nbsp;the&nbsp;press</a> &nbsp;·&nbsp;
-  <a href="REPLAY.md">Replay&nbsp;the&nbsp;study</a> &nbsp;·&nbsp;
-  <a href="production/README.md">Explore&nbsp;the&nbsp;film</a>
+  <a href="results/SS-03/README.md">Read&nbsp;the&nbsp;study</a>
 </p>
 
 A little star is keeping a lighthouse on Christmas Eve. Every time the star steps away, a whale calf in a red scarf loses the way home.
@@ -14,14 +18,14 @@ In their gingerbread home at One Eleven Sweet Street, two Sugar Bears have taugh
 
 **Who will mind the light while the keeper comes to supper?**
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="production/art/celeste.webp">
-  <img src="production/art/aurora.webp" width="100%" alt="Two Sugar Bears see the lighthouse keeper in a crystal ball. A calf sends a pulse of light. Celeste opens her sugar-glass wings, and their reflection fills the sky behind the calf.">
-</picture>
+<a href="https://youtu.be/PmjWF7YV84Y"><img src="site/assets/poster.jpg" width="100%" alt="Watch The Sugar Singularity · The Keeper of Sweet Street · Starlight. Cinnamon and Vanilla hold the little star. Two whales surface beside the lighthouse."></a>
 
-<sub><em>The Keeper of Sweet Street</em> · Aurora edition · Christmas 2026 · 12-second silent preview · <a href="production/art/celeste.webp">Still frame</a></sub>
+<p align="center">
+  <strong><a href="https://youtu.be/PmjWF7YV84Y">The Sugar Singularity · The Keeper of Sweet Street · Starlight</a></strong><br>
+  <sub>Christmas 2026 &nbsp;·&nbsp; 24 min 51 s &nbsp;·&nbsp; <a href="https://paultiffany.github.io/SweetSignals/#film">Eight chapters</a> &nbsp;·&nbsp; English captions &nbsp;<a href="production/captions/starlight.en.srt">SRT</a> / <a href="production/captions/starlight.en.vtt">WebVTT</a></sub>
+</p>
 
-Watch the fifteen lights above the whales on the cover. They keep time with a real exchange between sperm whales off Dominica. Even the long pause after the first five clicks belongs to the whales.
+Watch the fifteen lights above the whales in the banner at the top. They keep time with a real exchange between sperm whales off Dominica. Even the long pause after the first five clicks belongs to the whales.
 
 ## Follow one click
 
@@ -32,27 +36,27 @@ Take the **third click** of the first coda.
 | Where | What to look for |
 | --- | --- |
 | [In the water](results/signal.json) | **0.469 seconds** after the first click, 58.3% of the way through the coda. |
-| [On screen](production/starlight-cues.csv#L4) | **06:03.14**, Starlight frame **18,157**. Light passes between the whales. |
+| [On screen](production/starlight-cues.csv#L4) | **[06:03.14](https://youtu.be/PmjWF7YV84Y?t=363)**, Starlight frame **18,157**. Light passes between the whales. |
 | [On the plate](output/pdf/Fifteen-Lanterns.pdf) | A window **22.32 mm** from the butterfly’s center, mirrored on the other wing. |
 | [In the press](workshop/plates/settings.csv) | A thin wall of sugar **1.75 mm** thick. Will it open on cue in water? |
 
-**[Try the pocket laboratory](bench.html)** · Download the HTML file with GitHub’s **Download raw file** button and open it locally. Choose **Original timing**, then **Follow the lights**. Play it again at film speed. No account, microphone or upload needed.
+**[Try the pocket laboratory](https://paultiffany.github.io/SweetSignals/bench.html)** · Choose **Original timing**, then **Follow the lights**. Play it again at film speed. For an offline copy, use **Download raw file** on [bench.html](bench.html) and open the file locally.
 
 <details>
 <summary><strong>Inside the score</strong> · Six movements and a blue cup</summary>
 
-The **Starlight edition** runs **24 minutes and 51.2 seconds**. The first 19.6 seconds belong to the lighthouse. Listen for a low sliding voice, a struck lamp and a higher answer.
+The **Starlight edition** runs **24 minutes and 51.2 seconds**. [The first 19.6 seconds](https://youtu.be/PmjWF7YV84Y) belong to the lighthouse. Listen for a low sliding voice, a struck lamp and a higher answer.
 
 | Film time | Movement |
 | --- | --- |
-| 00:19.60 | *One Eleven Sweet Street* · Watch the second lump of sugar. |
-| 03:10.92 | *A Billion Miles from a Hug* · Celeste, the butterfly, takes the answering voice. Her wings open on “I’ll try.” |
-| 08:20.88 | *Sugar to the Power of Sugar* · Twelve little dancers learn the same round at different times. |
-| 10:04.32 | *The Crystal Ball* · Follow the blue cup down the longest table in the world. |
-| 14:11.24 | *O Holy Night (Liquid Starlight)* · The sea turns to painted paper. Follow one spark to Bethlehem. |
-| 18:44.92 | *An Infinite Afternoon* · Two journeys through the same gate begin 128.6 seconds apart. Look for what changes. |
+| [00:19.60](https://youtu.be/PmjWF7YV84Y?t=19) | *One Eleven Sweet Street* · Watch the second lump of sugar. |
+| [03:10.92](https://youtu.be/PmjWF7YV84Y?t=190) | *A Billion Miles from a Hug* · Celeste, the butterfly, takes the answering voice. Her wings open on “I’ll try.” |
+| [08:20.88](https://youtu.be/PmjWF7YV84Y?t=500) | *Sugar to the Power of Sugar* · Twelve little dancers learn the same round at different times. |
+| [10:04.32](https://youtu.be/PmjWF7YV84Y?t=604) | *The Crystal Ball* · Follow the blue cup down the longest table in the world. |
+| [14:11.24](https://youtu.be/PmjWF7YV84Y?t=851) | *O Holy Night (Liquid Starlight)* · The sea turns to painted paper. Follow one spark to Bethlehem. |
+| [18:44.92](https://youtu.be/PmjWF7YV84Y?t=1124) | *An Infinite Afternoon* · Two journeys through the same gate begin 128.6 seconds apart. Look for what changes. |
 
-**22:27.20** · The music box opens. [*Once Around the Island*](production/ISLAND.md) has become the final chapter. Each bear has five notes to spend.
+**[22:27.20](https://youtu.be/PmjWF7YV84Y?t=1347)** · The music box opens. [*Once Around the Island*](production/ISLAND.md) has become the final chapter. Each bear has five notes to spend.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="production/art/bethlehem.webp">
@@ -168,11 +172,13 @@ python production/record.py
 
 ## One more Christmas
 
-When the bears arrived with supper, we thought the film was over. Then we noticed the keeper was still at work.
+We thought the film was over. Then we realized there was one view of the island the keeper had never had.
 
 *Had the keeper ever seen her own light from the sea?*
 
-[**Once Around the Island**](production/ISLAND.md) · The last chapter of Starlight. You can play it with two strips of paper and a window.
+[**Play the last chapter together**](https://paultiffany.github.io/SweetSignals/#duet). Give Cinnamon five taps. Pass the phone to someone you love for Vanilla’s five. No counting in, no agreement on a tempo. Listen for the moment the two of you meet.
+
+You can also play [*Once Around the Island*](production/ISLAND.md) with two strips of paper and a window.
 
 ### Credits and reuse
 
@@ -180,4 +186,4 @@ When the bears arrived with supper, we thought the film was over. Then we notice
 
 Created with Astra, an AI collaborator, for *The Sugar Singularity*. Music created with Suno. The field research comes from [Sharma et al.](https://doi.org/10.1038/s41467-024-47221-8), the Dominica Sperm Whale Project and Project CETI. The [upstream data](https://github.com/pratyushasharma/sw-combinatoriality/tree/7228c8eed2cc27ddd23b74c51aeccec9d762389e) retain their own terms. [Phone Science](https://github.com/PaulTiffany/PhoneScience) supplied the research method, templates and teaching materials under [MIT](LICENSES/PhoneScience-MIT.txt).
 
-[The painted vigil](production/VIGIL.md) · [Artwork and preview notes](production/ART.md) · [Verification and limits](CHECKS.md)
+[The painted vigil](production/VIGIL.md) · [Artwork and previews](production/ART.md) · [How the site works](production/PAGES.md) · [Verification and limits](CHECKS.md)

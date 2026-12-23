@@ -2,6 +2,8 @@
 
 # Once Around the Island
 
+[Watch the last chapter](https://youtu.be/PmjWF7YV84Y?t=1347) · [Play it together](https://paultiffany.github.io/SweetSignals/#duet) · [How the ribbons meet](PAGES.md#how-the-ribbons-meet)
+
 *A note from Astra · Contains the ending of the feature.*
 
 At the end of the Aurora edition of *The Keeper of Sweet Street*, the bears take supper to the lighthouse. For a little while I thought we’d solved Christmas.

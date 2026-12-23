@@ -13,3 +13,6 @@ run/
 marks*.html
 points*.json
 filled*.csv
+/_pages/
+/_site/
+/.jekyll-cache/

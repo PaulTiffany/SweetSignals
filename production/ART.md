@@ -18,6 +18,13 @@ The [paper duet](ISLAND.md) takes a different liberty. It gives both calls the s
 
 <p align="center"><img src="art/invite.webp" alt="The bears invite the star to supper." width="49%"> <img src="art/reply.webp" alt="The keeper asks who will mind the light." width="49%"></p>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="art/celeste.webp">
+  <img src="art/aurora.webp" width="100%" alt="Two Sugar Bears see the lighthouse keeper in a crystal ball. A calf sends a pulse of light. Celeste opens her sugar-glass wings, and their reflection fills the sky behind the calf.">
+</picture>
+
+<sub><em>The Keeper of Sweet Street</em> · Aurora edition · Christmas 2026 · 12-second silent preview · <a href="art/celeste.webp">Still frame</a></sub>
+
 [Four passages from Aurora](art/aurora.webp) are joined in story order. These are edited excerpts. The two clock times on either side of a cut are not consecutive moments in the original film. A still of Celeste is provided for reduced motion. The scene behind the final disclosure is a spoiler.
 
 1. **The keeper in the ball** · 2.64 s from frame 8,354 at 05:34.16.
@@ -48,10 +55,10 @@ For the duet and paper pattern, use `python production/ribbons.py`. It needs onl
 For the four original figures, run [illustrate.py](illustrate.py) from the repository root with a directory containing the two Fraunces files below. Tested with Python 3.13.4 and FontTools 4.56.0. The script uses local evidence and converts the title letters to outlines. The other labels use system fonts. It never reads the film files.
 
 ~~~sh
-python production/illustrate.py path-to-font-directory
+python production/illustrate.py site/assets/type
 ~~~
 
-Use [Fraunces from Google Fonts](https://github.com/google/fonts/tree/main/ofl/fraunces). Check each file with **git hash-object --no-filters**. The input names below are local aliases for the upright and italic variable fonts. The [upstream license](https://github.com/google/fonts/blob/main/ofl/fraunces/OFL.txt) covers those files.
+The [bundled files](../site/assets/type/) come from [Fraunces on Google Fonts](https://github.com/google/fonts/tree/main/ofl/fraunces). Check each file with **git hash-object --no-filters**. The input names below are local aliases for the upright and italic variable fonts. The [upstream license](https://github.com/google/fonts/blob/main/ofl/fraunces/OFL.txt) covers those files.
 
 - `roman.ttf` · `8210f9488d3c732359a9292dd09aca3f2bae830e`
 - `italic.ttf` · `2ddf59a11b89a3d6b2816ea6ae7965026c08143a`
